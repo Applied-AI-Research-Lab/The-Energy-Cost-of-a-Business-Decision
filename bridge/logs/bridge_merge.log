@@ -1,0 +1,16 @@
+2026-11-27 15:13:47,233 merge INFO base google/gemma-4-E2B-it | adapter adapters/student_gemmaE2b | out <repo>/bridge/models/gemmaE2b-student-merged | free disk 272 GB
+
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]
+Loading weights:  40%|███▉      | 771/1951 [00:00<00:00, 7704.15it/s]
+Loading weights:  79%|███████▉  | 1542/1951 [00:00<00:00, 3885.72it/s]
+Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 4179.50it/s]
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:06<00:00,  6.28s/it]
+Writing model shards: 100%|██████████| 1/1 [00:06<00:00,  6.28s/it]
+2026-11-27 15:14:19,839 merge WARNING processor not saved: ModuleNotFoundError("Could not import module 'Gemma4Processor'. Are this object's requirements defined correctly?")
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 1099.86it/s]
+2026-11-27 15:14:20,176 merge INFO merged model saved: <repo>/bridge/models/gemmaE2b-student-merged
+2026-11-27 15:38:12,708 merge INFO merged model already present: <repo>/bridge/models/gemmaE2b-student-merged

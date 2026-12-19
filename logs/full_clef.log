@@ -1,0 +1,208 @@
+2026-10-19 10:16:48,282 bench INFO GPU 0: measuring idle power for 300 s
+2026-10-19 10:21:48,362 bench INFO GPU 0 idle 60.5 W
+
+Fetching 25 files:   0%|          | 0/25 [00:00<?, ?it/s]
+Fetching 25 files: 100%|██████████| 25/25 [00:00<00:00, 1443.09it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/1184 [00:00<09:48,  2.01it/s]
+Loading weights:   0%|          | 2/1184 [00:01<10:27,  1.88it/s]
+Loading weights:   1%|          | 14/1184 [00:01<01:07, 17.22it/s]
+Loading weights:   2%|▏         | 27/1184 [00:01<00:35, 32.93it/s]
+Loading weights:   3%|▎         | 36/1184 [00:01<00:27, 41.52it/s]
+Loading weights:   4%|▎         | 43/1184 [00:01<00:25, 44.17it/s]
+Loading weights:   4%|▍         | 50/1184 [00:01<00:23, 47.48it/s]
+Loading weights:   5%|▌         | 65/1184 [00:01<00:16, 69.59it/s]
+Loading weights:   6%|▋         | 74/1184 [00:01<00:15, 70.10it/s]
+Loading weights:   7%|▋         | 83/1184 [00:02<00:17, 63.17it/s]
+Loading weights:   8%|▊         | 95/1184 [00:02<00:15, 69.98it/s]
+Loading weights:   9%|▊         | 103/1184 [00:02<00:17, 62.49it/s]
+Loading weights:  10%|▉         | 118/1184 [00:02<00:13, 80.82it/s]
+Loading weights:  11%|█         | 128/1184 [00:02<00:13, 76.86it/s]
+Loading weights:  12%|█▏        | 137/1184 [00:02<00:14, 71.55it/s]
+Loading weights:  12%|█▎        | 148/1184 [00:02<00:14, 73.77it/s]
+Loading weights:  13%|█▎        | 156/1184 [00:03<00:15, 65.48it/s]
+Loading weights:  14%|█▍        | 171/1184 [00:03<00:12, 83.11it/s]
+Loading weights:  15%|█▌        | 181/1184 [00:03<00:12, 82.38it/s]
+Loading weights:  16%|█▌        | 190/1184 [00:03<00:14, 70.58it/s]
+Loading weights:  17%|█▋        | 200/1184 [00:03<00:13, 74.62it/s]
+Loading weights:  18%|█▊        | 208/1184 [00:03<00:15, 61.70it/s]
+Loading weights:  19%|█▉        | 224/1184 [00:03<00:11, 82.11it/s]
+Loading weights:  20%|█▉        | 234/1184 [00:04<00:11, 79.87it/s]
+Loading weights:  21%|██        | 243/1184 [00:04<00:13, 68.58it/s]
+Loading weights:  21%|██        | 251/1184 [00:04<00:13, 70.94it/s]
+Loading weights:  22%|██▏       | 259/1184 [00:04<00:14, 63.85it/s]
+Loading weights:  23%|██▎       | 272/1184 [00:04<00:12, 73.59it/s]
+Loading weights:  24%|██▎       | 280/1184 [00:04<00:12, 69.57it/s]
+Loading weights:  25%|██▍       | 293/1184 [00:04<00:11, 76.57it/s]
+Loading weights:  25%|██▌       | 301/1184 [00:05<00:11, 75.71it/s]
+Loading weights:  26%|██▌       | 309/1184 [00:05<00:12, 67.70it/s]
+Loading weights:  27%|██▋       | 316/1184 [00:05<00:13, 64.07it/s]
+Loading weights:  28%|██▊       | 330/1184 [00:05<00:10, 81.65it/s]
+Loading weights:  29%|██▊       | 339/1184 [00:05<00:11, 74.33it/s]
+Loading weights:  29%|██▉       | 347/1184 [00:05<00:12, 66.80it/s]
+Loading weights:  30%|███       | 360/1184 [00:05<00:10, 75.28it/s]
+Loading weights:  31%|███       | 368/1184 [00:06<00:12, 66.68it/s]
+Loading weights:  32%|███▏      | 383/1184 [00:06<00:09, 85.20it/s]
+Loading weights:  33%|███▎      | 393/1184 [00:06<00:09, 79.13it/s]
+Loading weights:  34%|███▍      | 402/1184 [00:06<00:10, 75.36it/s]
+Loading weights:  35%|███▍      | 411/1184 [00:06<00:09, 78.38it/s]
+Loading weights:  35%|███▌      | 420/1184 [00:06<00:11, 67.48it/s]
+Loading weights:  37%|███▋      | 436/1184 [00:06<00:08, 87.63it/s]
+Loading weights:  38%|███▊      | 446/1184 [00:06<00:09, 81.82it/s]
+Loading weights:  38%|███▊      | 455/1184 [00:07<00:09, 76.68it/s]
+Loading weights:  39%|███▉      | 466/1184 [00:07<00:09, 79.45it/s]
+Loading weights:  40%|████      | 475/1184 [00:07<00:10, 70.01it/s]
+Loading weights:  41%|████▏     | 489/1184 [00:07<00:10, 68.97it/s]
+Loading weights:  43%|████▎     | 505/1184 [00:07<00:08, 81.30it/s]
+Loading weights:  44%|████▍     | 518/1184 [00:07<00:07, 87.13it/s]
+Loading weights:  45%|████▍     | 528/1184 [00:08<00:08, 73.63it/s]
+Loading weights:  46%|████▌     | 543/1184 [00:08<00:07, 82.96it/s]
+Loading weights:  47%|████▋     | 553/1184 [00:08<00:08, 76.21it/s]
+Loading weights:  48%|████▊     | 566/1184 [00:08<00:07, 84.22it/s]
+Loading weights:  49%|████▊     | 575/1184 [00:08<00:07, 80.83it/s]
+Loading weights:  49%|████▉     | 584/1184 [00:08<00:08, 74.70it/s]
+Loading weights:  50%|█████     | 597/1184 [00:08<00:07, 81.59it/s]
+Loading weights:  52%|█████▏    | 610/1184 [00:09<00:06, 87.40it/s]
+Loading weights:  52%|█████▏    | 619/1184 [00:09<00:06, 85.15it/s]
+Loading weights:  53%|█████▎    | 628/1184 [00:09<00:06, 81.37it/s]
+Loading weights:  54%|█████▍    | 637/1184 [00:09<00:07, 73.73it/s]
+Loading weights:  55%|█████▍    | 650/1184 [00:09<00:06, 81.65it/s]
+Loading weights:  56%|█████▌    | 663/1184 [00:09<00:05, 88.46it/s]
+Loading weights:  57%|█████▋    | 672/1184 [00:09<00:05, 85.36it/s]
+Loading weights:  58%|█████▊    | 681/1184 [00:09<00:06, 82.44it/s]
+Loading weights:  58%|█████▊    | 690/1184 [00:10<00:06, 74.63it/s]
+Loading weights:  59%|█████▉    | 698/1184 [00:10<00:06, 75.74it/s]
+Loading weights:  60%|█████▉    | 709/1184 [00:10<00:05, 83.82it/s]
+Loading weights:  61%|██████    | 718/1184 [00:10<00:06, 77.13it/s]
+Loading weights:  62%|██████▏   | 731/1184 [00:10<00:05, 79.48it/s]
+Loading weights:  62%|██████▎   | 740/1184 [00:10<00:05, 79.00it/s]
+Loading weights:  64%|██████▎   | 754/1184 [00:10<00:04, 93.46it/s]
+Loading weights:  65%|██████▍   | 764/1184 [00:10<00:04, 87.30it/s]
+Loading weights:  65%|██████▌   | 773/1184 [00:11<00:05, 81.03it/s]
+Loading weights:  66%|██████▌   | 784/1184 [00:11<00:04, 83.10it/s]
+Loading weights:  67%|██████▋   | 793/1184 [00:11<00:05, 69.22it/s]
+Loading weights:  68%|██████▊   | 804/1184 [00:11<00:05, 73.36it/s]
+Loading weights:  69%|██████▉   | 822/1184 [00:11<00:03, 95.51it/s]
+Loading weights:  70%|███████   | 833/1184 [00:11<00:03, 95.67it/s]
+Loading weights:  71%|███████▏  | 844/1184 [00:11<00:04, 75.22it/s]
+Loading weights:  79%|███████▊  | 931/1184 [00:12<00:01, 244.74it/s]
+Loading weights:  89%|████████▉ | 1056/1184 [00:12<00:00, 478.73it/s]
+Loading weights: 100%|█████████▉| 1179/1184 [00:12<00:00, 653.88it/s]
+Loading weights: 100%|██████████| 1184/1184 [00:12<00:00, 96.75it/s] 
+2026-10-19 10:22:53,932 bench INFO clef main b=1 rep 0: 58.891 J/decision, 4.9 decisions/s
+2026-10-19 10:23:22,415 bench INFO clef main b=1 rep 1: 53.017 J/decision, 7.0 decisions/s
+2026-10-19 10:23:50,906 bench INFO clef main b=1 rep 2: 53.423 J/decision, 7.0 decisions/s
+2026-10-19 10:24:19,645 bench INFO clef main b=1 rep 3: 54.217 J/decision, 7.0 decisions/s
+2026-10-19 10:24:48,809 bench INFO clef main b=1 rep 4: 54.638 J/decision, 6.9 decisions/s
+2026-10-19 10:29:27,787 bench INFO clef main b=8 rep 0: 104.972 J/decision, 3.6 decisions/s
+2026-10-19 10:33:50,568 bench INFO clef main b=8 rep 1: 103.219 J/decision, 3.8 decisions/s
+2026-10-19 10:38:12,980 bench INFO clef main b=8 rep 2: 103.035 J/decision, 3.8 decisions/s
+2026-10-19 10:42:35,433 bench INFO clef main b=8 rep 3: 103.076 J/decision, 3.8 decisions/s
+2026-10-19 10:46:57,691 bench INFO clef main b=8 rep 4: 102.988 J/decision, 3.8 decisions/s
+[W1019 10:48:36.991801252 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2084569088 bytes (free: 1896742912, total: 99960487936).
+2026-10-19 10:51:45,095 bench INFO clef main b=32 rep 0: 107.558 J/decision, 3.6 decisions/s
+2026-10-19 10:56:22,443 bench INFO clef main b=32 rep 1: 107.376 J/decision, 3.6 decisions/s
+2026-10-19 11:00:59,785 bench INFO clef main b=32 rep 2: 107.307 J/decision, 3.6 decisions/s
+2026-10-19 11:05:36,868 bench INFO clef main b=32 rep 3: 107.227 J/decision, 3.6 decisions/s
+2026-10-19 11:10:14,037 bench INFO clef main b=32 rep 4: 107.235 J/decision, 3.6 decisions/s
+[W1019 11:10:14.837974534 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2929721344 bytes (free: 365821952, total: 99960487936).
+[W1019 11:10:23.820141195 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 6039797760 bytes (free: 3842899968, total: 99960487936).
+[W1019 11:10:23.820325806 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 6039797760 bytes (free: 3842899968, total: 99960487936).
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>/bp14/bench.py", line 323, in <module>
+    main()
+  File "<repo>/bp14/bench.py", line 289, in main
+    sysobj.decide(recs[: cfg["batch"]])                       # warm-up (not measured)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bp14/bench.py", line 61, in decide
+    return self.c.predict_batch(model, processor, enc, col, recs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bp14/runners/clef.py", line 39, in predict_batch
+    logits = model(batch)
+             ^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cache/huggingface/hub/models--Cloudflare--clef/snapshots/0b331204bb13fbd2ca93a64df1956f5b55478ce5/joint_schema_model.py", line 478, in forward
+    outputs = text_model(
+              ^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/transformers/utils/generic.py", line 1032, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 252, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1204, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/transformers/modeling_layers.py", line 93, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 785, in forward
+    hidden_states = self.linear_attn(
+                    ^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 535, in forward
+    core_attn_out, last_recurrent_state = self.chunk_gated_delta_rule(
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1446, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/fla/ops/backends/__init__.py", line 214, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1446, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/fla/ops/gated_delta_rule/chunk.py", line 567, in chunk_gated_delta_rule
+    o, final_state = ChunkGatedDeltaRuleFunction.apply(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/autograd/function.py", line 625, in apply
+    return super().apply(*args, **kwargs)  # type: ignore[misc]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/fla/utils/_decorators.py", line 152, in wrapper
+    return fn(*processed_args, **processed_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/amp/autocast_mode.py", line 481, in decorate_fwd
+    return fwd(*args, **kwargs)  # pyrefly: ignore [not-callable]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/fla/ops/gated_delta_rule/chunk.py", line 292, in forward
+    g, o, A, final_state, initial_state, g_input = chunk_gated_delta_rule_fwd(
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/fla/ops/gated_delta_rule/chunk.py", line 95, in chunk_gated_delta_rule_fwd
+    h, v_new, final_state = chunk_gated_delta_rule_fwd_h(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1446, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/fla/ops/backends/__init__.py", line 214, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-clef/lib/python3.12/site-packages/fla/ops/common/chunk_delta_h.py", line 706, in chunk_gated_delta_rule_fwd_h
+    h = k.new_empty(B, NT, HV, K, V)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 5.62 GiB. GPU 0 has a total capacity of 93.10 GiB of which 3.58 GiB is free. Including non-PyTorch memory, this process has 89.51 GiB memory in use. Of the allocated memory 86.49 GiB is allocated by PyTorch, and 2.27 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

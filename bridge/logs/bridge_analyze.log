@@ -1,0 +1,264 @@
+idle W: {0: 60.61535809832065, 1: 60.12511287013164}
+hf_gemma31b            mixed  b=1   net    96.60 J  cv 0.007    2.89/s  others 0
+hf_gemma31b            mixed  b=8   net   120.41 J  cv 0.005    2.51/s  others 0
+hf_gemma31b            sorted b=8   net    92.99 J  cv 0.006    3.15/s  others 0
+gemma_readout          mixed  b=1   net    36.83 J  cv 0.014    7.72/s  others 0
+gemma_readout          mixed  b=8   net    22.70 J  cv 0.008   14.33/s  others 0
+gemma_readout          mixed  b=32  net    20.25 J  cv 0.002   16.00/s  others 0
+gemma_readout          mixed  b=128 net    45.35 J  cv 0.001    7.41/s  others 0
+gemma_readout          sorted b=8   net    23.08 J  cv 0.011   14.31/s  others 0
+gemma_readout          sorted b=32  net    21.69 J  cv 0.001   15.07/s  others 0
+gemma_readout          sorted b=128 net    42.51 J  cv 0.000    7.89/s  others 0
+student_gemmaE2b       mixed  b=1   net    19.11 J  cv 0.046    9.15/s  others 0
+student_gemmaE2b       mixed  b=8   net    31.81 J  cv 0.011    8.57/s  others 0
+student_gemmaE2b       mixed  b=32  net    45.72 J  cv 0.004    6.33/s  others 0
+student_gemmaE2b       mixed  b=128 net    30.09 J  cv 0.003    8.93/s  others 0
+student_gemmaE2b       sorted b=8   net    19.11 J  cv 0.018   12.38/s  others 0
+student_gemmaE2b       sorted b=32  net    19.03 J  cv 0.008   12.65/s  others 0
+student_gemmaE2b       sorted b=128 net    19.09 J  cv 0.005   12.64/s  others 0
+vllm_gemmaE2b_student  mixed  b=1   net     8.15 J  cv 0.011    8.98/s  others 0
+vllm_gemmaE2b_student  mixed  b=8   net     4.21 J  cv 0.022   23.07/s  others 0
+vllm_gemmaE2b_student  mixed  b=32  net     3.78 J  cv 0.022   26.04/s  others 0
+vllm_gemmaE2b_student  mixed  b=128 net     3.17 J  cv 0.004   44.05/s  others 0
+vllm_gemmaE2b_student  sorted b=8   net     4.09 J  cv 0.067   24.39/s  others 0
+vllm_gemmaE2b_student  sorted b=32  net     3.46 J  cv 0.029   32.95/s  others 0
+vllm_gemmaE2b_student  sorted b=128 net     3.12 J  cv 0.009   45.70/s  others 0
+PAIR Gemma-4-31B readout    mixed  b=1   HF   96.60 J  vLLM   36.83 J  HF/vLLM 2.62
+PAIR Gemma-4-31B readout    mixed  b=8   HF  120.41 J  vLLM   22.70 J  HF/vLLM 5.31
+PAIR Gemma-4-31B readout    sorted b=8   HF   92.99 J  vLLM   23.08 J  HF/vLLM 4.03
+PAIR Gemma-4-E2B student    mixed  b=1   HF   19.11 J  vLLM    8.15 J  HF/vLLM 2.34
+PAIR Gemma-4-E2B student    mixed  b=8   HF   31.81 J  vLLM    4.21 J  HF/vLLM 7.55
+PAIR Gemma-4-E2B student    mixed  b=32  HF   45.72 J  vLLM    3.78 J  HF/vLLM 12.11
+PAIR Gemma-4-E2B student    mixed  b=128 HF   30.09 J  vLLM    3.17 J  HF/vLLM 9.48
+PAIR Gemma-4-E2B student    sorted b=8   HF   19.11 J  vLLM    4.09 J  HF/vLLM 4.67
+PAIR Gemma-4-E2B student    sorted b=32  HF   19.03 J  vLLM    3.46 J  HF/vLLM 5.50
+PAIR Gemma-4-E2B student    sorted b=128 HF   19.09 J  vLLM    3.12 J  HF/vLLM 6.12
+{
+ "gemma_readout": {
+  "n": 2000,
+  "accuracy": 0.7705
+ },
+ "student_gemmaE2b": {
+  "n": 2000,
+  "accuracy": 0.897
+ },
+ "vllm_gemmaE2b_student": {
+  "n": 2000,
+  "accuracy": 0.897
+ },
+ "agreement Gemma-4-E2B student": {
+  "top_answer_agreement": 0.999,
+  "n": 2000
+ }
+}
+{
+ "gemma_readout|mixed|1": {
+  "october_net_j": 37.01127001756349,
+  "bridge_net_j": 36.83234055555086,
+  "change_pct": -0.4834458853417378
+ },
+ "gemma_readout|mixed|8": {
+  "october_net_j": 23.674168614711544,
+  "bridge_net_j": 22.696790136095,
+  "change_pct": -4.1284595650348805
+ },
+ "gemma_readout|mixed|32": {
+  "october_net_j": 20.574487214329483,
+  "bridge_net_j": 20.24558852602657,
+  "change_pct": -1.5985753855087381
+ },
+ "gemma_readout|mixed|128": {
+  "october_net_j": 46.11445990521429,
+  "bridge_net_j": 45.34761246982549,
+  "change_pct": -1.6629218621773023
+ },
+ "gemma_readout|sorted|32": {
+  "october_net_j": 22.206363695486743,
+  "bridge_net_j": 21.689268810981673,
+  "change_pct": -2.3285887396781058
+ },
+ "gemma_readout|quality": {
+  "top_answer_agreement_with_october": 1.0,
+  "n": 2000
+ },
+ "student_gemmaE2b|mixed|1": {
+  "october_net_j": 18.796643144189385,
+  "bridge_net_j": 19.109414419141604,
+  "change_pct": 1.6639741072538516
+ },
+ "student_gemmaE2b|mixed|8": {
+  "october_net_j": 31.763314477404844,
+  "bridge_net_j": 31.808027638474574,
+  "change_pct": 0.1407698214288544
+ },
+ "student_gemmaE2b|mixed|32": {
+  "october_net_j": 45.96985993613575,
+  "bridge_net_j": 45.72069750245096,
+  "change_pct": -0.5420126013673698
+ },
+ "student_gemmaE2b|mixed|128": {
+  "october_net_j": 30.174319188604148,
+  "bridge_net_j": 30.093345924946902,
+  "change_pct": -0.26835158450840835
+ },
+ "student_gemmaE2b|sorted|8": {
+  "october_net_j": 19.00823701571215,
+  "bridge_net_j": 19.109029615472007,
+  "change_pct": 0.5302574861442588
+ },
+ "student_gemmaE2b|sorted|32": {
+  "october_net_j": 19.024348098232487,
+  "bridge_net_j": 19.03227290654123,
+  "change_pct": 0.04165613595705775
+ },
+ "student_gemmaE2b|sorted|128": {
+  "october_net_j": 19.431725577809633,
+  "bridge_net_j": 19.089505645432162,
+  "change_pct": -1.7611402086095462
+ },
+ "student_gemmaE2b|quality": {
+  "top_answer_agreement_with_october": 1.0,
+  "n": 2000
+ }
+}
+BRIDGE-DONE
+idle W: {0: 60.61535809832065, 1: 60.12511287013164}
+hf_gemma31b            mixed  b=1   net    96.60 J  cv 0.007    2.89/s  others 0
+hf_gemma31b            mixed  b=8   net   120.41 J  cv 0.005    2.51/s  others 0
+hf_gemma31b            mixed  b=32  net   120.30 J  cv 0.005    2.51/s  others 0
+hf_gemma31b            mixed  b=128 net   120.01 J  cv 0.000    2.53/s  others 0
+hf_gemma31b            sorted b=8   net    92.99 J  cv 0.006    3.15/s  others 0
+hf_gemma31b            sorted b=32  net    93.04 J  cv 0.007    3.14/s  others 0
+hf_gemma31b            sorted b=128 net    92.70 J  cv 0.000    3.17/s  others 0
+gemma_readout          mixed  b=1   net    36.83 J  cv 0.014    7.72/s  others 0
+gemma_readout          mixed  b=8   net    22.70 J  cv 0.008   14.33/s  others 0
+gemma_readout          mixed  b=32  net    20.25 J  cv 0.002   16.00/s  others 0
+gemma_readout          mixed  b=128 net    45.35 J  cv 0.001    7.41/s  others 0
+gemma_readout          sorted b=8   net    23.08 J  cv 0.011   14.31/s  others 0
+gemma_readout          sorted b=32  net    21.69 J  cv 0.001   15.07/s  others 0
+gemma_readout          sorted b=128 net    42.51 J  cv 0.000    7.89/s  others 0
+student_gemmaE2b       mixed  b=1   net    19.11 J  cv 0.046    9.15/s  others 0
+student_gemmaE2b       mixed  b=8   net    31.81 J  cv 0.011    8.57/s  others 0
+student_gemmaE2b       mixed  b=32  net    45.72 J  cv 0.004    6.33/s  others 0
+student_gemmaE2b       mixed  b=128 net    30.09 J  cv 0.003    8.93/s  others 0
+student_gemmaE2b       sorted b=8   net    19.11 J  cv 0.018   12.38/s  others 0
+student_gemmaE2b       sorted b=32  net    19.03 J  cv 0.008   12.65/s  others 0
+student_gemmaE2b       sorted b=128 net    19.09 J  cv 0.005   12.64/s  others 0
+vllm_gemmaE2b_student  mixed  b=1   net     8.15 J  cv 0.011    8.98/s  others 0
+vllm_gemmaE2b_student  mixed  b=8   net     4.21 J  cv 0.022   23.07/s  others 0
+vllm_gemmaE2b_student  mixed  b=32  net     3.78 J  cv 0.022   26.04/s  others 0
+vllm_gemmaE2b_student  mixed  b=128 net     3.17 J  cv 0.004   44.05/s  others 0
+vllm_gemmaE2b_student  sorted b=8   net     4.09 J  cv 0.067   24.39/s  others 0
+vllm_gemmaE2b_student  sorted b=32  net     3.46 J  cv 0.029   32.95/s  others 0
+vllm_gemmaE2b_student  sorted b=128 net     3.12 J  cv 0.009   45.70/s  others 0
+PAIR Gemma-4-31B readout    mixed  b=1   HF   96.60 J  vLLM   36.83 J  HF/vLLM 2.62
+PAIR Gemma-4-31B readout    mixed  b=8   HF  120.41 J  vLLM   22.70 J  HF/vLLM 5.31
+PAIR Gemma-4-31B readout    mixed  b=32  HF  120.30 J  vLLM   20.25 J  HF/vLLM 5.94
+PAIR Gemma-4-31B readout    mixed  b=128 HF  120.01 J  vLLM   45.35 J  HF/vLLM 2.65
+PAIR Gemma-4-31B readout    sorted b=8   HF   92.99 J  vLLM   23.08 J  HF/vLLM 4.03
+PAIR Gemma-4-31B readout    sorted b=32  HF   93.04 J  vLLM   21.69 J  HF/vLLM 4.29
+PAIR Gemma-4-31B readout    sorted b=128 HF   92.70 J  vLLM   42.51 J  HF/vLLM 2.18
+PAIR Gemma-4-E2B student    mixed  b=1   HF   19.11 J  vLLM    8.15 J  HF/vLLM 2.34
+PAIR Gemma-4-E2B student    mixed  b=8   HF   31.81 J  vLLM    4.21 J  HF/vLLM 7.55
+PAIR Gemma-4-E2B student    mixed  b=32  HF   45.72 J  vLLM    3.78 J  HF/vLLM 12.11
+PAIR Gemma-4-E2B student    mixed  b=128 HF   30.09 J  vLLM    3.17 J  HF/vLLM 9.48
+PAIR Gemma-4-E2B student    sorted b=8   HF   19.11 J  vLLM    4.09 J  HF/vLLM 4.67
+PAIR Gemma-4-E2B student    sorted b=32  HF   19.03 J  vLLM    3.46 J  HF/vLLM 5.50
+PAIR Gemma-4-E2B student    sorted b=128 HF   19.09 J  vLLM    3.12 J  HF/vLLM 6.12
+{
+ "hf_gemma31b": {
+  "n": 2000,
+  "accuracy": 0.77
+ },
+ "gemma_readout": {
+  "n": 2000,
+  "accuracy": 0.7705
+ },
+ "student_gemmaE2b": {
+  "n": 2000,
+  "accuracy": 0.897
+ },
+ "vllm_gemmaE2b_student": {
+  "n": 2000,
+  "accuracy": 0.897
+ },
+ "agreement Gemma-4-31B readout": {
+  "top_answer_agreement": 0.9975,
+  "n": 2000
+ },
+ "agreement Gemma-4-E2B student": {
+  "top_answer_agreement": 0.999,
+  "n": 2000
+ }
+}
+{
+ "gemma_readout|mixed|1": {
+  "october_net_j": 37.01127001756349,
+  "bridge_net_j": 36.83234055555086,
+  "change_pct": -0.4834458853417378
+ },
+ "gemma_readout|mixed|8": {
+  "october_net_j": 23.674168614711544,
+  "bridge_net_j": 22.696790136095,
+  "change_pct": -4.1284595650348805
+ },
+ "gemma_readout|mixed|32": {
+  "october_net_j": 20.574487214329483,
+  "bridge_net_j": 20.24558852602657,
+  "change_pct": -1.5985753855087381
+ },
+ "gemma_readout|mixed|128": {
+  "october_net_j": 46.11445990521429,
+  "bridge_net_j": 45.34761246982549,
+  "change_pct": -1.6629218621773023
+ },
+ "gemma_readout|sorted|32": {
+  "october_net_j": 22.206363695486743,
+  "bridge_net_j": 21.689268810981673,
+  "change_pct": -2.3285887396781058
+ },
+ "gemma_readout|quality": {
+  "top_answer_agreement_with_october": 1.0,
+  "n": 2000
+ },
+ "student_gemmaE2b|mixed|1": {
+  "october_net_j": 18.796643144189385,
+  "bridge_net_j": 19.109414419141604,
+  "change_pct": 1.6639741072538516
+ },
+ "student_gemmaE2b|mixed|8": {
+  "october_net_j": 31.763314477404844,
+  "bridge_net_j": 31.808027638474574,
+  "change_pct": 0.1407698214288544
+ },
+ "student_gemmaE2b|mixed|32": {
+  "october_net_j": 45.96985993613575,
+  "bridge_net_j": 45.72069750245096,
+  "change_pct": -0.5420126013673698
+ },
+ "student_gemmaE2b|mixed|128": {
+  "october_net_j": 30.174319188604148,
+  "bridge_net_j": 30.093345924946902,
+  "change_pct": -0.26835158450840835
+ },
+ "student_gemmaE2b|sorted|8": {
+  "october_net_j": 19.00823701571215,
+  "bridge_net_j": 19.109029615472007,
+  "change_pct": 0.5302574861442588
+ },
+ "student_gemmaE2b|sorted|32": {
+  "october_net_j": 19.024348098232487,
+  "bridge_net_j": 19.03227290654123,
+  "change_pct": 0.04165613595705775
+ },
+ "student_gemmaE2b|sorted|128": {
+  "october_net_j": 19.431725577809633,
+  "bridge_net_j": 19.089505645432162,
+  "change_pct": -1.7611402086095462
+ },
+ "student_gemmaE2b|quality": {
+  "top_answer_agreement_with_october": 1.0,
+  "n": 2000
+ }
+}
+BRIDGE-DONE-2

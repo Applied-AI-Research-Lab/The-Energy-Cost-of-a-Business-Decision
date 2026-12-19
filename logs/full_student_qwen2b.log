@@ -1,0 +1,39 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 8107.82it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-19 11:35:30,573 bench INFO student_qwen2b main b=1 rep 0: 29.100 J/decision, 6.4 decisions/s
+2026-10-19 11:35:50,412 bench INFO student_qwen2b main b=1 rep 1: 22.799 J/decision, 10.1 decisions/s
+2026-10-19 11:36:10,229 bench INFO student_qwen2b main b=1 rep 2: 22.747 J/decision, 10.1 decisions/s
+2026-10-19 11:36:30,049 bench INFO student_qwen2b main b=1 rep 3: 22.625 J/decision, 10.1 decisions/s
+2026-10-19 11:36:49,841 bench INFO student_qwen2b main b=1 rep 4: 22.667 J/decision, 10.1 decisions/s
+2026-10-19 11:38:46,035 bench INFO student_qwen2b main b=8 rep 0: 33.434 J/decision, 8.7 decisions/s
+2026-10-19 11:40:25,683 bench INFO student_qwen2b main b=8 rep 1: 31.276 J/decision, 10.0 decisions/s
+2026-10-19 11:42:05,405 bench INFO student_qwen2b main b=8 rep 2: 31.241 J/decision, 10.0 decisions/s
+2026-10-19 11:43:45,366 bench INFO student_qwen2b main b=8 rep 3: 31.068 J/decision, 10.0 decisions/s
+2026-10-19 11:45:27,097 bench INFO student_qwen2b main b=8 rep 4: 31.232 J/decision, 9.8 decisions/s
+2026-10-19 11:48:08,922 bench INFO student_qwen2b main b=32 rep 0: 47.916 J/decision, 6.3 decisions/s
+2026-10-19 11:50:17,542 bench INFO student_qwen2b main b=32 rep 1: 41.446 J/decision, 7.8 decisions/s
+2026-10-19 11:52:26,159 bench INFO student_qwen2b main b=32 rep 2: 41.483 J/decision, 7.8 decisions/s
+2026-10-19 11:54:34,612 bench INFO student_qwen2b main b=32 rep 3: 41.355 J/decision, 7.8 decisions/s
+2026-10-19 11:56:43,503 bench INFO student_qwen2b main b=32 rep 4: 41.297 J/decision, 7.8 decisions/s
+2026-10-19 11:58:34,917 bench INFO student_qwen2b main b=128 rep 0: 29.338 J/decision, 10.1 decisions/s
+2026-10-19 12:00:10,774 bench INFO student_qwen2b main b=128 rep 1: 28.556 J/decision, 10.4 decisions/s
+2026-10-19 12:01:46,691 bench INFO student_qwen2b main b=128 rep 2: 28.519 J/decision, 10.4 decisions/s
+2026-10-19 12:03:22,672 bench INFO student_qwen2b main b=128 rep 3: 28.519 J/decision, 10.4 decisions/s
+2026-10-19 12:04:58,452 bench INFO student_qwen2b main b=128 rep 4: 28.467 J/decision, 10.4 decisions/s
+2026-10-19 12:05:04,659 bench INFO student_qwen2b len256 b=32 rep 0: 7.104 J/decision, 54.0 decisions/s
+2026-10-19 12:05:10,105 bench INFO student_qwen2b len256 b=32 rep 1: 6.937 J/decision, 55.5 decisions/s
+2026-10-19 12:05:15,561 bench INFO student_qwen2b len256 b=32 rep 2: 6.923 J/decision, 55.4 decisions/s
+2026-10-19 12:05:21,019 bench INFO student_qwen2b len256 b=32 rep 3: 6.924 J/decision, 55.3 decisions/s
+2026-10-19 12:05:26,481 bench INFO student_qwen2b len256 b=32 rep 4: 6.950 J/decision, 55.3 decisions/s
+2026-10-19 12:05:45,047 bench INFO student_qwen2b len1k b=32 rep 0: 21.215 J/decision, 17.9 decisions/s
+2026-10-19 12:06:01,847 bench INFO student_qwen2b len1k b=32 rep 1: 21.188 J/decision, 17.9 decisions/s
+2026-10-19 12:06:18,619 bench INFO student_qwen2b len1k b=32 rep 2: 21.045 J/decision, 17.9 decisions/s
+2026-10-19 12:06:35,427 bench INFO student_qwen2b len1k b=32 rep 3: 21.088 J/decision, 17.9 decisions/s
+2026-10-19 12:06:52,223 bench INFO student_qwen2b len1k b=32 rep 4: 21.085 J/decision, 17.9 decisions/s
+2026-10-19 12:07:19,859 bench INFO student_qwen2b len4k b=32 rep 0: 30.105 J/decision, 12.0 decisions/s
+2026-10-19 12:07:44,750 bench INFO student_qwen2b len4k b=32 rep 1: 30.100 J/decision, 12.1 decisions/s
+2026-10-19 12:08:09,658 bench INFO student_qwen2b len4k b=32 rep 2: 30.064 J/decision, 12.1 decisions/s
+2026-10-19 12:08:34,551 bench INFO student_qwen2b len4k b=32 rep 3: 30.073 J/decision, 12.1 decisions/s
+2026-10-19 12:08:59,454 bench INFO student_qwen2b len4k b=32 rep 4: 30.061 J/decision, 12.1 decisions/s
+2026-10-19 12:13:18,413 bench INFO student_qwen2b quality run: 2000 predictions

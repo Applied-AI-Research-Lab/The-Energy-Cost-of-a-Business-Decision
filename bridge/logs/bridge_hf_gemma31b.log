@@ -1,0 +1,252 @@
+2026-11-27 15:38:12,851 bench INFO GPU 0: measuring idle power for 300 s
+2026-11-27 15:43:12,875 bench INFO GPU 0 idle 60.6 W
+
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]
+Loading weights:  73%|███████▎  | 869/1188 [00:00<00:00, 8688.16it/s]
+Loading weights: 100%|██████████| 1188/1188 [00:00<00:00, 8775.65it/s]
+2026-11-27 15:43:35,699 bench INFO google/gemma-4-31B-it: base model without adapter (bridge readout)
+[W1127 15:43:47.608191295 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 96468992 bytes (free: 38666240, total: 99960487936).
+2026-11-27 15:44:55,084 bench INFO hf_gemma31b main b=1 rep 0: 118.857 J/decision, 2.6 decisions/s
+2026-11-27 15:46:02,357 bench INFO hf_gemma31b main b=1 rep 1: 116.834 J/decision, 3.0 decisions/s
+2026-11-27 15:47:09,870 bench INFO hf_gemma31b main b=1 rep 2: 117.569 J/decision, 3.0 decisions/s
+2026-11-27 15:48:17,207 bench INFO hf_gemma31b main b=1 rep 3: 117.488 J/decision, 3.0 decisions/s
+2026-11-27 15:49:24,517 bench INFO hf_gemma31b main b=1 rep 4: 117.254 J/decision, 3.0 decisions/s
+[W1127 15:53:56.713164929 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 98566144 bytes (free: 70123520, total: 99960487936).
+2026-11-27 15:56:14,847 bench INFO hf_gemma31b main b=8 rep 0: 146.250 J/decision, 2.5 decisions/s
+2026-11-27 16:02:50,660 bench INFO hf_gemma31b main b=8 rep 1: 144.200 J/decision, 2.5 decisions/s
+2026-11-27 16:09:26,140 bench INFO hf_gemma31b main b=8 rep 2: 144.015 J/decision, 2.5 decisions/s
+2026-11-27 16:16:01,955 bench INFO hf_gemma31b main b=8 rep 3: 144.085 J/decision, 2.5 decisions/s
+2026-11-27 16:22:37,571 bench INFO hf_gemma31b main b=8 rep 4: 144.087 J/decision, 2.5 decisions/s
+[W1127 16:23:31.953609937 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 1247805440 bytes (free: 374210560, total: 99960487936).
+[W1127 16:23:37.812992880 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 1902116864 bytes (free: 946733056, total: 99960487936).
+[W1127 16:23:37.813185656 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 1902116864 bytes (free: 946733056, total: 99960487936).
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>/bridge/bp14/bench.py", line 374, in <module>
+    main()
+  File "<repo>/bridge/bp14/bench.py", line 340, in main
+    res, lat = run_config(sysobj, meter, recs, cfg["batch"], mc, keep)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/bench.py", line 279, in run_config
+    out = sysobj.decide(sub)
+          ^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/bench.py", line 174, in decide
+    probs, _ = self.scorer(pre, [len(r["options"]) for r in recs])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/student.py", line 321, in scorer
+    p, d = score_options([prefixes[i] for i in small], [ks[i] for i in small], backend, cids, prune=READOUT_PRUNE)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/readout.py", line 65, in score_options
+    outs = next_logprobs(batch)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/student.py", line 276, in fn
+    logits, col = logits_at(model, ids.to(device), att.to(device), lasts)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/student.py", line 102, in logits_at
+    out = model(input_ids=ids, attention_mask=att, logits_to_keep=torch.tensor(keep, device=ids.device))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 2558, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 2406, in forward
+    outputs = self.language_model(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 286, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 1692, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/modeling_layers.py", line 109, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 1398, in forward
+    hidden_states, _ = self.self_attn(
+                       ^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 1261, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py", line 158, in sdpa_attention_forward
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.77 GiB. GPU 0 has a total capacity of 93.10 GiB of which 902.88 MiB is free. Including non-PyTorch memory, this process has 92.21 GiB memory in use. Of the allocated memory 87.24 GiB is allocated by PyTorch, and 4.23 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]
+Loading weights:  74%|███████▍  | 881/1188 [00:00<00:00, 8781.14it/s]
+Loading weights: 100%|██████████| 1188/1188 [00:00<00:00, 8769.10it/s]
+2026-11-27 16:24:00,235 bench INFO google/gemma-4-31B-it: base model without adapter (bridge readout)
+2026-11-27 16:29:33,669 bench INFO hf_gemma31b main b=8 rep 0: 113.793 J/decision, 3.1 decisions/s
+2026-11-27 16:34:48,940 bench INFO hf_gemma31b main b=8 rep 1: 111.889 J/decision, 3.2 decisions/s
+2026-11-27 16:40:04,121 bench INFO hf_gemma31b main b=8 rep 2: 111.857 J/decision, 3.2 decisions/s
+2026-11-27 16:45:19,278 bench INFO hf_gemma31b main b=8 rep 3: 111.762 J/decision, 3.2 decisions/s
+2026-11-27 16:50:34,654 bench INFO hf_gemma31b main b=8 rep 4: 111.803 J/decision, 3.2 decisions/s
+[W1127 16:50:36.742882751 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 1602224128 bytes (free: 1009647616, total: 99960487936).
+[W1127 16:50:41.057961951 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2441084928 bytes (free: 1204682752, total: 99960487936).
+[W1127 16:50:41.058144045 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2441084928 bytes (free: 1204682752, total: 99960487936).
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>/bridge/bp14/bench.py", line 374, in <module>
+    main()
+  File "<repo>/bridge/bp14/bench.py", line 332, in main
+    sysobj.decide(sub)
+  File "<repo>/bridge/bp14/bench.py", line 174, in decide
+    probs, _ = self.scorer(pre, [len(r["options"]) for r in recs])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/student.py", line 321, in scorer
+    p, d = score_options([prefixes[i] for i in small], [ks[i] for i in small], backend, cids, prune=READOUT_PRUNE)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/readout.py", line 65, in score_options
+    outs = next_logprobs(batch)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/student.py", line 276, in fn
+    logits, col = logits_at(model, ids.to(device), att.to(device), lasts)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/bridge/bp14/student.py", line 102, in logits_at
+    out = model(input_ids=ids, attention_mask=att, logits_to_keep=torch.tensor(keep, device=ids.device))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 2558, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 2406, in forward
+    outputs = self.language_model(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 286, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 1692, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/modeling_layers.py", line 109, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 1398, in forward
+    hidden_states, _ = self.self_attn(
+                       ^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/models/gemma4/modeling_gemma4.py", line 1261, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv-train/lib/python3.12/site-packages/transformers/integrations/sdpa_attention.py", line 158, in sdpa_attention_forward
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.27 GiB. GPU 0 has a total capacity of 93.10 GiB of which 1.12 GiB is free. Including non-PyTorch memory, this process has 91.96 GiB memory in use. Of the allocated memory 86.07 GiB is allocated by PyTorch, and 5.18 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]
+Loading weights:  74%|███████▎  | 874/1188 [00:00<00:00, 8712.88it/s]
+Loading weights: 100%|██████████| 1188/1188 [00:00<00:00, 8883.40it/s]
+2026-11-27 19:41:33,605 bench INFO google/gemma-4-31B-it: base model without adapter (bridge readout)
+[W1127 19:41:44.414514775 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 96468992 bytes (free: 65929216, total: 99960487936).
+[W1127 19:46:19.438550492 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 98566144 bytes (free: 86900736, total: 99960487936).
+2026-11-27 19:48:37,458 bench INFO hf_gemma31b main b=32 rep 0: 146.220 J/decision, 2.4 decisions/s
+2026-11-27 19:55:12,702 bench INFO hf_gemma31b main b=32 rep 1: 144.065 J/decision, 2.5 decisions/s
+2026-11-27 20:01:47,840 bench INFO hf_gemma31b main b=32 rep 2: 143.968 J/decision, 2.5 decisions/s
+2026-11-27 20:08:22,958 bench INFO hf_gemma31b main b=32 rep 3: 143.904 J/decision, 2.5 decisions/s
+2026-11-27 20:14:58,365 bench INFO hf_gemma31b main b=32 rep 4: 143.968 J/decision, 2.5 decisions/s
+2026-11-27 20:22:21,849 bench INFO hf_gemma31b main b=128 rep 0: 144.017 J/decision, 2.5 decisions/s
+2026-11-27 20:28:57,125 bench INFO hf_gemma31b main b=128 rep 1: 143.978 J/decision, 2.5 decisions/s
+2026-11-27 20:35:32,636 bench INFO hf_gemma31b main b=128 rep 2: 143.940 J/decision, 2.5 decisions/s
+2026-11-27 20:42:07,884 bench INFO hf_gemma31b main b=128 rep 3: 143.966 J/decision, 2.5 decisions/s
+2026-11-27 20:48:43,339 bench INFO hf_gemma31b main b=128 rep 4: 143.980 J/decision, 2.5 decisions/s
+2026-11-27 21:01:49,315 bench INFO hf_gemma31b quality run: 2000 predictions
+
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]
+Loading weights:  72%|███████▏  | 857/1188 [00:00<00:00, 8527.62it/s]
+Loading weights: 100%|██████████| 1188/1188 [00:00<00:00, 8421.40it/s]
+2026-11-27 21:02:12,217 bench INFO google/gemma-4-31B-it: base model without adapter (bridge readout)
+[W1127 21:02:17.199879402 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 96468992 bytes (free: 80609280, total: 99960487936).
+[W1127 21:02:27.844679561 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 98566144 bytes (free: 26083328, total: 99960487936).
+2026-11-27 21:08:08,746 bench INFO hf_gemma31b main b=32 rep 0: 114.182 J/decision, 3.0 decisions/s
+2026-11-27 21:13:24,528 bench INFO hf_gemma31b main b=32 rep 1: 111.929 J/decision, 3.2 decisions/s
+2026-11-27 21:18:40,130 bench INFO hf_gemma31b main b=32 rep 2: 111.896 J/decision, 3.2 decisions/s
+2026-11-27 21:23:55,449 bench INFO hf_gemma31b main b=32 rep 3: 111.828 J/decision, 3.2 decisions/s
+2026-11-27 21:29:11,136 bench INFO hf_gemma31b main b=32 rep 4: 111.844 J/decision, 3.2 decisions/s
+2026-11-27 21:36:19,324 bench INFO hf_gemma31b main b=128 rep 0: 111.815 J/decision, 3.2 decisions/s
+2026-11-27 21:41:34,635 bench INFO hf_gemma31b main b=128 rep 1: 111.803 J/decision, 3.2 decisions/s
+2026-11-27 21:46:50,308 bench INFO hf_gemma31b main b=128 rep 2: 111.905 J/decision, 3.2 decisions/s
+2026-11-27 21:52:05,712 bench INFO hf_gemma31b main b=128 rep 3: 111.802 J/decision, 3.2 decisions/s
+2026-11-27 21:57:21,115 bench INFO hf_gemma31b main b=128 rep 4: 111.781 J/decision, 3.2 decisions/s

@@ -1,0 +1,15 @@
+{
+ "seconds": 300.0044472310692,
+ "joules_counter": 18184.877,
+ "joules_trace": 18202.834902223804,
+ "mean_w": 60.675355140186916,
+ "max_w": 60.92,
+ "samples": 2996,
+ "idle_w": 60.61535809832065,
+ "gpu": 0,
+ "name": "NVIDIA H100 NVL",
+ "driver": "570.211.01",
+ "power_limit_w": 400.0,
+ "processes": 0,
+ "pids": []
+}

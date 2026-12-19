@@ -1,0 +1,12 @@
+== tmux
+bp14-clefrest: 1 windows (created Mon Oct 19 11:11:20 2026)
+bp14-finish: 1 windows (created Mon Oct 19 10:16:47 2026)
+bp14-gpu0: 1 windows (created Mon Oct 19 10:16:47 2026)
+bp14-gpu1: 1 windows (created Mon Oct 19 10:16:47 2026)
+bp14-gpu2: 1 windows (created Mon Oct 19 10:16:47 2026)
+bp14-gpu3: 1 windows (created Mon Oct 19 10:16:47 2026)
+== GPUs
+0, 0 %, 0 MiB
+1, 0 %, 0 MiB
+2, 0 %, 0 MiB
+3, 0 %, 0 MiB

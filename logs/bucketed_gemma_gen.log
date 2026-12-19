@@ -1,0 +1,150 @@
+(MainProcess pid=2038571) INFO 10-19 21:45:49 [api_utils.py:286] non-default args: {'seed': 20261010, 'max_model_len': 8192, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 128, 'max_logprobs': 64, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 0, 'video': 0}, 'model': 'google/gemma-4-31B-it'}
+(MainProcess pid=2038571) INFO 10-19 21:45:50 [model.py:699] Resolved architecture: Gemma4ForConditionalGeneration
+(MainProcess pid=2038571) INFO 10-19 21:45:50 [model.py:2109] Using max model len 8192
+(MainProcess pid=2038571) WARNING 10-19 21:45:50 [model.py:1069] Model does not support mm_device_do_normalize, forcing mm_device_do_normalize = False.
+(MainProcess pid=2038571) INFO 10-19 21:45:53 [model.py:917] All limits of multimodal modalities supported by the model are set to 0, running in text-only mode.
+(MainProcess pid=2038571) INFO 10-19 21:45:53 [model.py:974] Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+(MainProcess pid=2038571) INFO 10-19 21:45:53 [scheduler.py:308] Chunked prefill is enabled with max_num_batched_tokens=16384.
+(MainProcess pid=2038571) INFO 10-19 21:45:53 [config.py:259] Gemma4 model has heterogeneous head dimensions {'sliding_attention': 256, 'full_attention': 512}. Using FA4 for all layers to avoid mixed FA3/FA4 penalty.
+
+Parse safetensors files:   0%|          | 0/2 [00:00<?, ?it/s]
+Parse safetensors files:  50%|█████     | 1/2 [00:00<00:00,  1.18it/s]
+Parse safetensors files: 100%|██████████| 2/2 [00:01<00:00,  1.48it/s]
+Parse safetensors files: 100%|██████████| 2/2 [00:01<00:00,  1.42it/s]
+(MainProcess pid=2038571) INFO 10-19 21:45:55 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=2038846) INFO 10-19 21:46:00 [core.py:129] Initializing a V1 LLM engine (v0.31.0) with config: model='google/gemma-4-31B-it', speculative_config=None, tokenizer='google/gemma-4-31B-it', skip_tokenizer_init=False, tokenizer_mode=auto, revision=main, tokenizer_revision=main, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=20261010, served_model_name=google/gemma-4-31B-it, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [16384], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 256, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_jit_warmup=True, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None)
+(EngineCore pid=2038846) INFO 10-19 21:46:01 [parallel_state.py:1825] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_18c7f2d738e948d087b627bd1fe9b783 backend=nccl
+(EngineCore pid=2038846) INFO 10-19 21:46:01 [parallel_state.py:2269] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=2038846) INFO 10-19 21:46:01 [gpu_worker.py:479] Using V2 Model Runner
+(EngineCore pid=2038846) INFO 10-19 21:46:02 [model_runner.py:375] Loading model from scratch...
+(EngineCore pid=2038846) INFO 10-19 21:46:03 [cuda.py:526] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=2038846) INFO 10-19 21:46:03 [flash_attn.py:1167] Using FlashAttention version 4
+<frozen importlib._bootstrap_external>:1297: FutureWarning: The cuda.cudart module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.runtime module instead.
+<frozen importlib._bootstrap_external>:1297: FutureWarning: The cuda.nvrtc module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.nvrtc module instead.
+(EngineCore pid=2038846) INFO 10-19 21:46:04 [weight_utils.py:1063] Filesystem type for checkpoints: EXT4. Checkpoint size: 58.25 GiB. Available RAM: 974.38 GiB.
+(EngineCore pid=2038846) INFO 10-19 21:46:04 [weight_utils.py:1086] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:09<00:09,  9.20s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:12<00:00,  5.82s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:12<00:00,  6.32s/it]
+
+(EngineCore pid=2038846) INFO 10-19 21:46:17 [default_loader.py:484] Loading weights took 12.93 seconds
+(EngineCore pid=2038846) INFO 10-19 21:46:18 [model_runner.py:407] Model loading took 57.91 GiB memory and 15.662613 seconds
+(EngineCore pid=2038846) INFO 10-19 21:46:18 [topk_topp_sampler.py:124] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=2038846) INFO 10-19 21:46:18 [torch_utils.py:286] Reducing Torch threads from 72 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+(EngineCore pid=2038846) INFO 10-19 21:46:18 [utils.py:343] Using LBNHC KV cache layout.
+(EngineCore pid=2038846) INFO 10-19 21:46:32 [backends.py:1088] vLLM's torch.compile cache is disabled.
+(EngineCore pid=2038846) INFO 10-19 21:46:32 [backends.py:1151] Dynamo bytecode transform time: 13.80 s
+(EngineCore pid=2038846) INFO 10-19 21:46:33 [backends.py:391] Compiling a graph for compile range (1, 16384) takes 0.61 s
+(EngineCore pid=2038846) INFO 10-19 21:46:35 [monitor.py:53] torch.compile and initial profiling/warmup run together took 17.12 s in total
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/35 [00:00<?, ?it/s]<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__Tensorgmemoi64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i641_None_10'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+
+Capturing CUDA graphs (PIECEWISE):   3%|▎         | 1/35 [00:07<04:17,  7.58s/it]
+Capturing CUDA graphs (PIECEWISE):   6%|▌         | 2/35 [00:07<01:45,  3.19s/it]
+Capturing CUDA graphs (PIECEWISE):   9%|▊         | 3/35 [00:07<00:56,  1.78s/it]
+Capturing CUDA graphs (PIECEWISE):  14%|█▍        | 5/35 [00:08<00:24,  1.20it/s]
+Capturing CUDA graphs (PIECEWISE):  17%|█▋        | 6/35 [00:08<00:18,  1.61it/s]
+Capturing CUDA graphs (PIECEWISE):  20%|██        | 7/35 [00:08<00:13,  2.13it/s]
+Capturing CUDA graphs (PIECEWISE):  26%|██▌       | 9/35 [00:08<00:07,  3.30it/s]
+Capturing CUDA graphs (PIECEWISE):  31%|███▏      | 11/35 [00:08<00:05,  4.48it/s]
+Capturing CUDA graphs (PIECEWISE):  37%|███▋      | 13/35 [00:08<00:03,  5.59it/s]
+Capturing CUDA graphs (PIECEWISE):  40%|████      | 14/35 [00:08<00:03,  6.14it/s]
+Capturing CUDA graphs (PIECEWISE):  43%|████▎     | 15/35 [00:09<00:02,  6.70it/s]
+Capturing CUDA graphs (PIECEWISE):  46%|████▌     | 16/35 [00:09<00:02,  7.25it/s]
+Capturing CUDA graphs (PIECEWISE):  49%|████▊     | 17/35 [00:09<00:02,  7.70it/s]
+Capturing CUDA graphs (PIECEWISE):  51%|█████▏    | 18/35 [00:09<00:02,  8.17it/s]
+Capturing CUDA graphs (PIECEWISE):  54%|█████▍    | 19/35 [00:09<00:01,  8.58it/s]
+Capturing CUDA graphs (PIECEWISE):  57%|█████▋    | 20/35 [00:09<00:01,  8.86it/s]
+Capturing CUDA graphs (PIECEWISE):  60%|██████    | 21/35 [00:09<00:01,  9.09it/s]
+Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 22/35 [00:09<00:01,  9.33it/s]
+Capturing CUDA graphs (PIECEWISE):  69%|██████▊   | 24/35 [00:09<00:01,  9.64it/s]
+Capturing CUDA graphs (PIECEWISE):  71%|███████▏  | 25/35 [00:10<00:01,  9.65it/s]
+Capturing CUDA graphs (PIECEWISE):  77%|███████▋  | 27/35 [00:10<00:00,  9.88it/s]
+Capturing CUDA graphs (PIECEWISE):  80%|████████  | 28/35 [00:10<00:00,  9.86it/s]
+Capturing CUDA graphs (PIECEWISE):  86%|████████▌ | 30/35 [00:10<00:00,  9.92it/s]
+Capturing CUDA graphs (PIECEWISE):  91%|█████████▏| 32/35 [00:10<00:00,  9.96it/s]
+Capturing CUDA graphs (PIECEWISE):  97%|█████████▋| 34/35 [00:10<00:00, 10.33it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 35/35 [00:11<00:00,  3.18it/s]
+
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 18.81it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 18.78it/s]
+(EngineCore pid=2038846) INFO 10-19 21:46:51 [model_runner.py:1087] Graph capturing finished in 12 secs, took 0.58 GiB
+(EngineCore pid=2038846) INFO 10-19 21:46:52 [gpu_worker.py:692] Available KV cache memory: 22.07 GiB
+(EngineCore pid=2038846) INFO 10-19 21:46:52 [gpu_worker.py:707] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.9000 is equivalent to --gpu-memory-utilization=0.8934 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.9066. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+(EngineCore pid=2038846) INFO 10-19 21:46:52 [kv_cache_utils.py:2464] GPU KV cache size: 26,242 tokens, Maximum concurrency for 8,192 tokens per request: 3.20x
+(EngineCore pid=2038846) INFO 10-19 21:46:52 [kernel_warmup.py:172] JIT kernel warmup starting.
+
+JIT kernel warmup (5 compile keys):   0%|          | 0/1 [00:00<?, ?kernel/s]<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__FakeTensorBFloat16div1div1div1i64div8i64div81_FakeTensorBFloat16div1div1div1div1i64div8i6'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+
+JIT kernel warmup (5 compile keys): 100%|██████████| 1/1 [00:05<00:00,  5.51s/kernel, FA4DenseAttentionKernel (5 keys)]
+JIT kernel warmup (5 compile keys): 100%|██████████| 1/1 [00:05<00:00,  5.51s/kernel, FA4DenseAttentionKernel (5 keys)]
+(EngineCore pid=2038846) INFO 10-19 21:46:57 [kernel_warmup.py:185] JIT kernel warmup finished in 5.51s.
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/35 [00:00<?, ?it/s]
+Capturing CUDA graphs (PIECEWISE):   3%|▎         | 1/35 [00:00<00:03,  8.94it/s]
+Capturing CUDA graphs (PIECEWISE):   6%|▌         | 2/35 [00:00<00:03,  9.17it/s]
+Capturing CUDA graphs (PIECEWISE):  11%|█▏        | 4/35 [00:00<00:03,  9.79it/s]
+Capturing CUDA graphs (PIECEWISE):  17%|█▋        | 6/35 [00:00<00:02, 10.01it/s]
+Capturing CUDA graphs (PIECEWISE):  23%|██▎       | 8/35 [00:00<00:02, 10.22it/s]
+Capturing CUDA graphs (PIECEWISE):  29%|██▊       | 10/35 [00:00<00:02, 10.17it/s]
+Capturing CUDA graphs (PIECEWISE):  34%|███▍      | 12/35 [00:01<00:02, 10.34it/s]
+Capturing CUDA graphs (PIECEWISE):  40%|████      | 14/35 [00:01<00:02, 10.41it/s]
+Capturing CUDA graphs (PIECEWISE):  46%|████▌     | 16/35 [00:01<00:01, 10.50it/s]
+Capturing CUDA graphs (PIECEWISE):  51%|█████▏    | 18/35 [00:01<00:01, 10.56it/s]
+Capturing CUDA graphs (PIECEWISE):  57%|█████▋    | 20/35 [00:01<00:01, 10.59it/s]
+Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 22/35 [00:02<00:01, 10.72it/s]
+Capturing CUDA graphs (PIECEWISE):  69%|██████▊   | 24/35 [00:02<00:01, 10.83it/s]
+Capturing CUDA graphs (PIECEWISE):  74%|███████▍  | 26/35 [00:02<00:00, 10.89it/s]
+Capturing CUDA graphs (PIECEWISE):  80%|████████  | 28/35 [00:02<00:00, 11.01it/s]
+Capturing CUDA graphs (PIECEWISE):  86%|████████▌ | 30/35 [00:02<00:00, 11.12it/s]
+Capturing CUDA graphs (PIECEWISE):  91%|█████████▏| 32/35 [00:03<00:00, 11.23it/s]
+Capturing CUDA graphs (PIECEWISE):  97%|█████████▋| 34/35 [00:03<00:00, 11.31it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 35/35 [00:03<00:00, 10.71it/s]
+
+Capturing CUDA graphs (FULL):   0%|          | 0/19 [00:00<?, ?it/s]
+Capturing CUDA graphs (FULL):  11%|█         | 2/19 [00:00<00:00, 18.94it/s]
+Capturing CUDA graphs (FULL):  21%|██        | 4/19 [00:00<00:00, 19.47it/s]
+Capturing CUDA graphs (FULL):  32%|███▏      | 6/19 [00:00<00:00, 19.66it/s]
+Capturing CUDA graphs (FULL):  47%|████▋     | 9/19 [00:00<00:00, 20.28it/s]
+Capturing CUDA graphs (FULL):  63%|██████▎   | 12/19 [00:00<00:00, 20.93it/s]
+Capturing CUDA graphs (FULL):  79%|███████▉  | 15/19 [00:01<00:00, 10.88it/s]<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__Tensorgmemoi64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tens'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+
+Capturing CUDA graphs (FULL):  89%|████████▉ | 17/19 [00:05<00:01,  1.61it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 19/19 [00:05<00:00,  1.95it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 19/19 [00:05<00:00,  3.30it/s]
+(EngineCore pid=2038846) INFO 10-19 21:47:08 [model_runner.py:1087] Graph capturing finished in 10 secs, took 0.26 GiB
+(EngineCore pid=2038846) INFO 10-19 21:47:08 [gpu_worker.py:892] CUDA graph pool memory: 0.26 GiB (actual), 0.62 GiB (estimated), difference: 0.36 GiB (138.6%).
+(EngineCore pid=2038846) INFO 10-19 21:47:08 [gpu_worker.py:955] Free memory on device (92.58/93.1 GiB) on startup. Desired GPU memory utilization is (0.9, 83.79 GiB). Actual usage is 58.31 GiB for consumed memory (weights + non-torch), 3.41 GiB for peak activation, and 0.26 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=23258160231` (21.66 GiB) to fit into requested memory, or `--kv-cache-memory=32703837696` (30.46 GiB) to fully utilize gpu memory. Current kv cache memory in use is 22.07 GiB.
+(EngineCore pid=2038846) INFO 10-19 21:47:08 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore pid=2038846) INFO 10-19 21:47:09 [core.py:373] init engine (profile, create kv cache, warmup model) took 51.17 s (compilation: 17.12 s)
+(EngineCore pid=2038846) INFO 10-19 21:47:09 [kv_cache_utils.py:772] kv cache group sizes [16, 16, 16, 16, 16, 32]
+(EngineCore pid=2038846) INFO 10-19 21:47:09 [kv_cache_utils.py:773] kv lcm block sizes 32
+(EngineCore pid=2038846) INFO 10-19 21:47:09 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=2038571) INFO 10-19 21:47:15 [hf.py:646] Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.
+(EngineCore pid=2038846) WARNING 10-19 21:47:15 [jit_monitor.py:140] CuTeDSL JIT compilation during inference: FlashAttentionForwardSm90. This causes a latency spike; consider extending warmup to cover this shape/config.
+<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__Tensorgmemoi64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i641_None_10'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+(EngineCore pid=2038846) INFO 10-19 21:47:30 [block_pool.py:864] Successfully reset prefix cache
+2026-10-19 21:49:08,864 bench INFO gemma_gen main b=32 rep 0: 38.974 J/decision, 10.2 decisions/s
+(EngineCore pid=2038846) INFO 10-19 21:49:08 [block_pool.py:864] Successfully reset prefix cache
+2026-10-19 21:50:48,272 bench INFO gemma_gen main b=32 rep 1: 39.385 J/decision, 10.1 decisions/s
+(EngineCore pid=2038846) INFO 10-19 21:50:48 [block_pool.py:864] Successfully reset prefix cache
+2026-10-19 21:52:29,082 bench INFO gemma_gen main b=32 rep 2: 39.964 J/decision, 9.9 decisions/s
+(EngineCore pid=2038846) INFO 10-19 21:52:29 [block_pool.py:864] Successfully reset prefix cache
+2026-10-19 21:54:09,361 bench INFO gemma_gen main b=32 rep 3: 39.767 J/decision, 10.0 decisions/s
+(EngineCore pid=2038846) INFO 10-19 21:54:09 [block_pool.py:864] Successfully reset prefix cache
+2026-10-19 21:55:48,924 bench INFO gemma_gen main b=32 rep 4: 39.472 J/decision, 10.1 decisions/s
+(MainProcess pid=2038571) INFO 10-19 21:55:48 [utils.py:638] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=2038846) INFO 10-19 21:55:48 [core.py:1409] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=2038846) INFO 10-19 21:55:48 [core.py:1558] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=2038846) INFO 10-19 21:55:48 [core.py:1589] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=2038846) INFO 10-19 21:55:48 [core.py:1422] [shutdown] EngineCore: exiting busy loop

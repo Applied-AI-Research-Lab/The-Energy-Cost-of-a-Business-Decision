@@ -1,0 +1,52 @@
+           system  batch  reps  j_net_natural  j_net_length  j_net_change  decisions_per_s_natural  decisions_per_s_length  cv_length  other_processes_max
+             clef      8     5         87.398        42.299        -0.516                    3.771                   7.620      0.014                    0
+             clef     32     5         90.551        43.405        -0.521                    3.605                   7.457      0.000                    0
+             clef    128     5         91.604        43.427        -0.526                    3.530                   7.451      0.001                    0
+       clef_flash      8     5         28.146        13.809        -0.509                   11.242                  21.232      0.048                    0
+       clef_flash     32     5         28.289        13.781        -0.513                   11.082                  21.806      0.002                    0
+       clef_flash    128     5         30.404        16.203        -0.467                   10.101                  18.160      0.184                    0
+             pplx      8     5         52.285        26.987        -0.484                    6.408                  12.183      0.003                    0
+             pplx     32     5         52.085        26.796        -0.486                    6.441                  12.302      0.001                    0
+             pplx    128     5         52.070        26.751        -0.486                    6.445                  12.323      0.001                    0
+ student_gemmaE2b      8     5         31.763        19.008        -0.402                    8.646                  12.145      0.016                    0
+ student_gemmaE2b     32     5         45.970        19.024        -0.586                    6.333                  12.249      0.011                    0
+ student_gemmaE2b    128     5         30.174        19.432        -0.356                    8.975                  12.253      0.007                    0
+   student_qwen2b      8     5         25.450        16.315        -0.359                    9.716                  13.096      0.028                    0
+   student_qwen2b     32     5         34.625        16.273        -0.530                    7.486                  13.332      0.030                    0
+   student_qwen2b    128     5         22.890        16.434        -0.282                   10.372                  13.073      0.011                    0
+        gemma_gen     32     5         33.475        33.514         0.001                   10.002                  10.039      0.010                    0
+    gemma_gen_fp8     32     5         27.756        25.752        -0.072                   11.965                  12.923      0.005                    0
+         qwen_gen     32     5         51.541        49.133        -0.047                    6.501                   6.869      0.050                    0
+    gemma_readout     32     5         20.574        22.206         0.079                   15.696                  14.567      0.008                    0
+gemma_readout_fp8     32     5         16.743        16.135        -0.036                   18.396                  19.216      0.002                    0
+       qwen_think     32     5        178.291       171.198        -0.040                    1.847                   1.934      0.027                    0
+           system  batch    n  argmax_agreement  max_abs_prob_diff  acc_length  acc_natural
+             clef    128 1000             1.000             0.0000       0.834        0.834
+             clef     32 1000             1.000             0.0000       0.834        0.834
+             clef      8 1000             0.999             0.0260       0.835        0.834
+       clef_flash    128 1000             1.000             0.0000       0.828        0.828
+       clef_flash     32 1000             1.000             0.0000       0.828        0.828
+       clef_flash      8 1000             0.999             0.0177       0.829        0.828
+        gemma_gen     32 1000             1.000             0.0500       0.765        0.765
+    gemma_gen_fp8     32 1000             1.000             0.2000       0.764        0.764
+    gemma_readout     32 1000             1.000             0.0151       0.774        0.774
+gemma_readout_fp8     32 1000             1.000             0.0044       0.773        0.773
+             pplx    128 1000             0.998             0.0368       0.824        0.826
+             pplx     32 1000             0.998             0.0368       0.824        0.826
+             pplx      8 1000             0.998             0.0368       0.824        0.826
+         qwen_gen     32 1000             0.992             0.9793       0.779        0.776
+       qwen_think     32  200             0.975             0.9020       0.805        0.800
+ student_gemmaE2b    128 1000             0.999             0.8133       0.902        0.903
+ student_gemmaE2b     32 1000             0.996             0.9879       0.900        0.903
+ student_gemmaE2b      8 1000             0.998             0.8133       0.902        0.903
+   student_qwen2b    128 1000             1.000             0.0000       0.900        0.900
+   student_qwen2b     32 1000             1.000             0.0000       0.900        0.900
+   student_qwen2b      8 1000             1.000             0.0000       0.900        0.900
+decision       clef  clef_flash  gemma_readout  gemma_readout_fp8  pplx  qwen_readout  student_gemmaE2b  student_qwen2b
+generative                                                                                                             
+gemma_gen      0.77        2.43           1.51               2.08  1.25          0.03              1.76            2.06
+gemma_gen_fp8  0.59        1.87           1.16               1.60  0.96          0.02              1.35            1.58
+qwen_gen       1.13        3.57           2.21               3.05  1.83          0.05              2.58            3.02
+qwen_think     3.94       12.42           7.71              10.61  6.39          0.16              9.00           10.52
+2026-10-19 21:58:20,352 bucketing INFO tables -> <repo>/results/bucketed/tables
+BUCKETED-DONE Mon Oct 19 09:58:20 PM EEST 2026

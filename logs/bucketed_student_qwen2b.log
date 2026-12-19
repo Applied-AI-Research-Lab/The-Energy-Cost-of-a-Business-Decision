@@ -1,0 +1,20 @@
+2026-10-19 20:59:36,818 bench INFO GPU 3: measuring idle power for 300 s
+2026-10-19 21:04:36,835 bench INFO GPU 3 idle 60.2 W
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 8071.01it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-19 21:06:18,307 bench INFO student_qwen2b main b=8 rep 0: 21.987 J/decision, 11.7 decisions/s
+2026-10-19 21:07:32,371 bench INFO student_qwen2b main b=8 rep 1: 20.643 J/decision, 13.5 decisions/s
+2026-10-19 21:08:46,981 bench INFO student_qwen2b main b=8 rep 2: 20.699 J/decision, 13.4 decisions/s
+2026-10-19 21:10:01,617 bench INFO student_qwen2b main b=8 rep 3: 20.671 J/decision, 13.4 decisions/s
+2026-10-19 21:11:16,238 bench INFO student_qwen2b main b=8 rep 4: 20.630 J/decision, 13.4 decisions/s
+2026-10-19 21:12:44,189 bench INFO student_qwen2b main b=32 rep 0: 21.913 J/decision, 12.5 decisions/s
+2026-10-19 21:13:58,066 bench INFO student_qwen2b main b=32 rep 1: 20.539 J/decision, 13.5 decisions/s
+2026-10-19 21:15:11,850 bench INFO student_qwen2b main b=32 rep 2: 20.522 J/decision, 13.6 decisions/s
+2026-10-19 21:16:25,767 bench INFO student_qwen2b main b=32 rep 3: 20.513 J/decision, 13.5 decisions/s
+2026-10-19 21:17:39,703 bench INFO student_qwen2b main b=32 rep 4: 20.482 J/decision, 13.5 decisions/s
+2026-10-19 21:19:16,108 bench INFO student_qwen2b main b=128 rep 0: 21.450 J/decision, 12.9 decisions/s
+2026-10-19 21:20:32,790 bench INFO student_qwen2b main b=128 rep 1: 20.997 J/decision, 13.0 decisions/s
+2026-10-19 21:21:49,066 bench INFO student_qwen2b main b=128 rep 2: 20.909 J/decision, 13.1 decisions/s
+2026-10-19 21:23:05,198 bench INFO student_qwen2b main b=128 rep 3: 20.912 J/decision, 13.1 decisions/s
+2026-10-19 21:24:21,254 bench INFO student_qwen2b main b=128 rep 4: 20.932 J/decision, 13.2 decisions/s

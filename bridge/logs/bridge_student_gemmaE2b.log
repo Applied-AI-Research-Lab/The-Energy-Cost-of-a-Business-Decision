@@ -1,0 +1,41 @@
+2026-11-27 15:38:13,004 bench INFO GPU 1: measuring idle power for 300 s
+2026-11-27 15:43:13,022 bench INFO GPU 1 idle 60.1 W
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 937/1951 [00:00<00:00, 9368.60it/s]Loading weights:  98%|█████████▊| 1916/1951 [00:00<00:00, 9615.31it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9590.24it/s]
+2026-11-27 15:44:05,152 bench INFO student_gemmaE2b main b=1 rep 0: 31.227 J/decision, 5.7 decisions/s
+2026-11-27 15:44:25,154 bench INFO student_gemmaE2b main b=1 rep 1: 24.393 J/decision, 10.0 decisions/s
+2026-11-27 15:44:45,117 bench INFO student_gemmaE2b main b=1 rep 2: 24.670 J/decision, 10.0 decisions/s
+2026-11-27 15:45:05,153 bench INFO student_gemmaE2b main b=1 rep 3: 24.872 J/decision, 10.0 decisions/s
+2026-11-27 15:45:25,152 bench INFO student_gemmaE2b main b=1 rep 4: 24.985 J/decision, 10.0 decisions/s
+2026-11-27 15:47:33,917 bench INFO student_gemmaE2b main b=8 rep 0: 40.102 J/decision, 7.8 decisions/s
+2026-11-27 15:49:28,117 bench INFO student_gemmaE2b main b=8 rep 1: 38.527 J/decision, 8.8 decisions/s
+2026-11-27 15:51:23,166 bench INFO student_gemmaE2b main b=8 rep 2: 38.614 J/decision, 8.7 decisions/s
+2026-11-27 15:53:17,087 bench INFO student_gemmaE2b main b=8 rep 3: 38.512 J/decision, 8.8 decisions/s
+2026-11-27 15:55:10,908 bench INFO student_gemmaE2b main b=8 rep 4: 38.440 J/decision, 8.8 decisions/s
+2026-11-27 15:57:55,964 bench INFO student_gemmaE2b main b=32 rep 0: 55.727 J/decision, 6.2 decisions/s
+2026-11-27 16:00:33,515 bench INFO student_gemmaE2b main b=32 rep 1: 55.120 J/decision, 6.3 decisions/s
+2026-11-27 16:03:11,046 bench INFO student_gemmaE2b main b=32 rep 2: 55.082 J/decision, 6.3 decisions/s
+2026-11-27 16:05:48,449 bench INFO student_gemmaE2b main b=32 rep 3: 55.096 J/decision, 6.4 decisions/s
+2026-11-27 16:08:25,867 bench INFO student_gemmaE2b main b=32 rep 4: 55.093 J/decision, 6.4 decisions/s
+2026-11-27 16:10:33,831 bench INFO student_gemmaE2b main b=128 rep 0: 37.040 J/decision, 8.9 decisions/s
+2026-11-27 16:12:25,526 bench INFO student_gemmaE2b main b=128 rep 1: 36.753 J/decision, 9.0 decisions/s
+2026-11-27 16:14:17,270 bench INFO student_gemmaE2b main b=128 rep 2: 36.748 J/decision, 9.0 decisions/s
+2026-11-27 16:16:09,080 bench INFO student_gemmaE2b main b=128 rep 3: 36.769 J/decision, 8.9 decisions/s
+2026-11-27 16:18:00,998 bench INFO student_gemmaE2b main b=128 rep 4: 36.823 J/decision, 8.9 decisions/s
+[W1127 16:21:36.848313984 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 7321157632 bytes (free: 6671958016, total: 99960487936).
+2026-11-27 16:23:08,736 bench INFO student_gemmaE2b quality run: 2000 predictions
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  41%|████▏     | 806/1951 [00:00<00:00, 8050.58it/s]Loading weights:  84%|████████▍ | 1644/1951 [00:00<00:00, 8243.54it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 8297.94it/s]
+2026-11-27 16:24:55,591 bench INFO student_gemmaE2b main b=8 rep 0: 25.059 J/decision, 11.3 decisions/s
+2026-11-27 16:26:14,714 bench INFO student_gemmaE2b main b=8 rep 1: 23.700 J/decision, 12.6 decisions/s
+2026-11-27 16:27:33,805 bench INFO student_gemmaE2b main b=8 rep 2: 23.711 J/decision, 12.6 decisions/s
+2026-11-27 16:28:52,767 bench INFO student_gemmaE2b main b=8 rep 3: 23.729 J/decision, 12.7 decisions/s
+2026-11-27 16:30:11,727 bench INFO student_gemmaE2b main b=8 rep 4: 23.683 J/decision, 12.7 decisions/s
+2026-11-27 16:31:41,715 bench INFO student_gemmaE2b main b=32 rep 0: 24.170 J/decision, 12.4 decisions/s
+2026-11-27 16:33:00,250 bench INFO student_gemmaE2b main b=32 rep 1: 23.662 J/decision, 12.7 decisions/s
+2026-11-27 16:34:18,894 bench INFO student_gemmaE2b main b=32 rep 2: 23.693 J/decision, 12.7 decisions/s
+2026-11-27 16:35:37,620 bench INFO student_gemmaE2b main b=32 rep 3: 23.703 J/decision, 12.7 decisions/s
+2026-11-27 16:36:56,235 bench INFO student_gemmaE2b main b=32 rep 4: 23.695 J/decision, 12.7 decisions/s
+2026-11-27 16:38:36,071 bench INFO student_gemmaE2b main b=128 rep 0: 24.052 J/decision, 12.5 decisions/s
+2026-11-27 16:39:55,092 bench INFO student_gemmaE2b main b=128 rep 1: 23.845 J/decision, 12.7 decisions/s
+2026-11-27 16:41:14,096 bench INFO student_gemmaE2b main b=128 rep 2: 23.813 J/decision, 12.7 decisions/s
+2026-11-27 16:42:32,857 bench INFO student_gemmaE2b main b=128 rep 3: 23.745 J/decision, 12.7 decisions/s
+2026-11-27 16:43:51,766 bench INFO student_gemmaE2b main b=128 rep 4: 23.770 J/decision, 12.7 decisions/s

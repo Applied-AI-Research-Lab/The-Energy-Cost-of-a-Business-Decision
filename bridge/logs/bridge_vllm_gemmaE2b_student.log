@@ -1,0 +1,297 @@
+(MainProcess pid=3661666) INFO 11-27 16:44:01 [api_utils.py:286] non-default args: {'seed': 20261010, 'max_model_len': 8192, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 128, 'max_logprobs': 64, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 0, 'video': 0}, 'model': '<repo>/bridge/models/gemmaE2b-student-merged'}
+(MainProcess pid=3661666) INFO 11-27 16:44:01 [model.py:699] Resolved architecture: Gemma4ForConditionalGeneration
+(MainProcess pid=3661666) INFO 11-27 16:44:01 [model.py:2109] Using max model len 8192
+(MainProcess pid=3661666) WARNING 11-27 16:44:01 [model.py:1069] Model does not support mm_device_do_normalize, forcing mm_device_do_normalize = False.
+(MainProcess pid=3661666) INFO 11-27 16:44:03 [scheduler.py:308] Chunked prefill is enabled with max_num_batched_tokens=16384.
+(MainProcess pid=3661666) INFO 11-27 16:44:03 [config.py:259] Gemma4 model has heterogeneous head dimensions {'sliding_attention': 256, 'full_attention': 512}. Using FA4 for all layers to avoid mixed FA3/FA4 penalty.
+(MainProcess pid=3661666) INFO 11-27 16:44:03 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=3661666) INFO 11-27 16:44:30 [base.py:255] Multi-modal warmup completed in 0.206s
+(EngineCore pid=3661989) INFO 11-27 16:44:30 [core.py:129] Initializing a V1 LLM engine (v0.31.0) with config: model='<repo>/bridge/models/gemmaE2b-student-merged', speculative_config=None, tokenizer='<repo>/bridge/models/gemmaE2b-student-merged', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=20261010, served_model_name=<repo>/bridge/models/gemmaE2b-student-merged, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [16384], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 256, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_jit_warmup=True, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None)
+(EngineCore pid=3661989) INFO 11-27 16:44:31 [parallel_state.py:1825] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_b849d9d546b7456e9c3db5275cdaaa7d backend=nccl
+(EngineCore pid=3661989) INFO 11-27 16:44:31 [parallel_state.py:2269] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=3661989) INFO 11-27 16:44:31 [gpu_worker.py:479] Using V2 Model Runner
+(EngineCore pid=3661989) INFO 11-27 16:44:33 [model_runner.py:375] Loading model from scratch...
+(EngineCore pid=3661989) INFO 11-27 16:44:33 [cuda.py:526] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=3661989) INFO 11-27 16:44:33 [flash_attn.py:1167] Using FlashAttention version 4
+<frozen importlib._bootstrap_external>:1297: FutureWarning: The cuda.cudart module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.runtime module instead.
+<frozen importlib._bootstrap_external>:1297: FutureWarning: The cuda.nvrtc module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.nvrtc module instead.
+(EngineCore pid=3661989) INFO 11-27 16:44:34 [weight_utils.py:1063] Filesystem type for checkpoints: EXT4. Checkpoint size: 9.51 GiB. Available RAM: 971.72 GiB.
+(EngineCore pid=3661989) INFO 11-27 16:44:34 [weight_utils.py:1086] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.44s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.44s/it]
+
+(EngineCore pid=3661989) INFO 11-27 16:44:35 [default_loader.py:484] Loading weights took 1.59 seconds
+(EngineCore pid=3661989) INFO 11-27 16:44:36 [model_runner.py:407] Model loading took 9.66 GiB memory and 3.850472 seconds
+(EngineCore pid=3661989) INFO 11-27 16:44:36 [topk_topp_sampler.py:124] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=3661989) INFO 11-27 16:44:36 [torch_utils.py:286] Reducing Torch threads from 72 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+(EngineCore pid=3661989) INFO 11-27 16:44:36 [utils.py:343] Using LBNHC KV cache layout.
+(EngineCore pid=3661989) INFO 11-27 16:44:36 [encoder_runner.py:131] Encoder cache will be initialized with a budget of 16384 tokens, and profiled with 21 audio items of the maximum feature size.
+(EngineCore pid=3661989) INFO 11-27 16:44:45 [backends.py:1088] vLLM's torch.compile cache is disabled.
+(EngineCore pid=3661989) INFO 11-27 16:44:45 [backends.py:1151] Dynamo bytecode transform time: 8.24 s
+(EngineCore pid=3661989) INFO 11-27 16:44:46 [backends.py:391] Compiling a graph for compile range (1, 16384) takes 0.59 s
+(EngineCore pid=3661989) INFO 11-27 16:44:48 [monitor.py:53] torch.compile and initial profiling/warmup run together took 11.53 s in total
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/35 [00:00<?, ?it/s]<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__Tensorgmemoi64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i641_None_10'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+
+Capturing CUDA graphs (PIECEWISE):   3%|▎         | 1/35 [00:07<04:13,  7.45s/it]
+Capturing CUDA graphs (PIECEWISE):  11%|█▏        | 4/35 [00:07<00:44,  1.45s/it]
+Capturing CUDA graphs (PIECEWISE):  20%|██        | 7/35 [00:07<00:19,  1.43it/s]
+Capturing CUDA graphs (PIECEWISE):  26%|██▌       | 9/35 [00:07<00:12,  2.09it/s]
+Capturing CUDA graphs (PIECEWISE):  34%|███▍      | 12/35 [00:07<00:06,  3.36it/s]
+Capturing CUDA graphs (PIECEWISE):  40%|████      | 14/35 [00:08<00:04,  4.38it/s]
+Capturing CUDA graphs (PIECEWISE):  46%|████▌     | 16/35 [00:08<00:03,  5.66it/s]
+Capturing CUDA graphs (PIECEWISE):  54%|█████▍    | 19/35 [00:08<00:02,  7.75it/s]
+Capturing CUDA graphs (PIECEWISE):  60%|██████    | 21/35 [00:08<00:01,  9.10it/s]
+Capturing CUDA graphs (PIECEWISE):  66%|██████▌   | 23/35 [00:08<00:01, 10.66it/s]
+Capturing CUDA graphs (PIECEWISE):  71%|███████▏  | 25/35 [00:08<00:00, 12.12it/s]
+Capturing CUDA graphs (PIECEWISE):  77%|███████▋  | 27/35 [00:08<00:00, 13.60it/s]
+Capturing CUDA graphs (PIECEWISE):  83%|████████▎ | 29/35 [00:08<00:00, 14.77it/s]
+Capturing CUDA graphs (PIECEWISE):  89%|████████▊ | 31/35 [00:08<00:00, 15.89it/s]
+Capturing CUDA graphs (PIECEWISE):  97%|█████████▋| 34/35 [00:09<00:00, 17.64it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 35/35 [00:09<00:00,  3.81it/s]
+
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 33.51it/s]
+(EngineCore pid=3661989) INFO 11-27 16:45:00 [model_runner.py:1087] Graph capturing finished in 10 secs, took 0.38 GiB
+(EngineCore pid=3661989) INFO 11-27 16:45:01 [gpu_worker.py:692] Available KV cache memory: 71.59 GiB
+(EngineCore pid=3661989) INFO 11-27 16:45:01 [gpu_worker.py:707] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.9000 is equivalent to --gpu-memory-utilization=0.8955 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.9045. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+(EngineCore pid=3661989) INFO 11-27 16:45:01 [kv_cache_utils.py:2464] GPU KV cache size: 4,159,839 tokens, Maximum concurrency for 8,192 tokens per request: 507.79x
+(EngineCore pid=3661989) INFO 11-27 16:45:01 [kernel_warmup.py:172] JIT kernel warmup starting.
+
+JIT kernel warmup (5 compile keys):   0%|          | 0/1 [00:00<?, ?kernel/s]<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__FakeTensorBFloat16div1div1div1i64div8i64div81_FakeTensorBFloat16div1div1div1div1i64div8i6'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+
+JIT kernel warmup (5 compile keys): 100%|██████████| 1/1 [00:05<00:00,  5.40s/kernel, FA4DenseAttentionKernel (5 keys)]
+JIT kernel warmup (5 compile keys): 100%|██████████| 1/1 [00:05<00:00,  5.40s/kernel, FA4DenseAttentionKernel (5 keys)]
+(EngineCore pid=3661989) INFO 11-27 16:45:06 [kernel_warmup.py:185] JIT kernel warmup finished in 5.40s.
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/35 [00:00<?, ?it/s]
+Capturing CUDA graphs (PIECEWISE):   9%|▊         | 3/35 [00:00<00:01, 24.10it/s]
+Capturing CUDA graphs (PIECEWISE):  17%|█▋        | 6/35 [00:00<00:01, 24.64it/s]
+Capturing CUDA graphs (PIECEWISE):  26%|██▌       | 9/35 [00:00<00:01, 24.80it/s]
+Capturing CUDA graphs (PIECEWISE):  34%|███▍      | 12/35 [00:00<00:00, 24.97it/s]
+Capturing CUDA graphs (PIECEWISE):  43%|████▎     | 15/35 [00:00<00:00, 24.64it/s]
+Capturing CUDA graphs (PIECEWISE):  51%|█████▏    | 18/35 [00:00<00:00, 24.71it/s]
+Capturing CUDA graphs (PIECEWISE):  60%|██████    | 21/35 [00:00<00:00, 24.67it/s]
+Capturing CUDA graphs (PIECEWISE):  69%|██████▊   | 24/35 [00:00<00:00, 24.67it/s]
+Capturing CUDA graphs (PIECEWISE):  77%|███████▋  | 27/35 [00:01<00:00, 24.59it/s]
+Capturing CUDA graphs (PIECEWISE):  86%|████████▌ | 30/35 [00:01<00:00, 24.50it/s]
+Capturing CUDA graphs (PIECEWISE):  94%|█████████▍| 33/35 [00:01<00:00, 24.45it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 35/35 [00:01<00:00, 24.60it/s]
+
+Capturing CUDA graphs (FULL):   0%|          | 0/19 [00:00<?, ?it/s]
+Capturing CUDA graphs (FULL):  21%|██        | 4/19 [00:00<00:00, 35.60it/s]
+Capturing CUDA graphs (FULL):  42%|████▏     | 8/19 [00:00<00:00, 35.80it/s]<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__Tensorgmemoi64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tens'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+
+Capturing CUDA graphs (FULL):  63%|██████▎   | 12/19 [00:04<00:03,  1.80it/s]
+Capturing CUDA graphs (FULL):  84%|████████▍ | 16/19 [00:05<00:01,  2.87it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 19/19 [00:06<00:00,  2.50it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 19/19 [00:06<00:00,  2.86it/s]
+(EngineCore pid=3661989) INFO 11-27 16:45:16 [model_runner.py:1087] Graph capturing finished in 9 secs, took 0.19 GiB
+(EngineCore pid=3661989) INFO 11-27 16:45:16 [gpu_worker.py:892] CUDA graph pool memory: 0.19 GiB (actual), 0.42 GiB (estimated), difference: 0.23 GiB (124.2%).
+(EngineCore pid=3661989) INFO 11-27 16:45:16 [gpu_worker.py:955] Free memory on device (92.58/93.1 GiB) on startup. Desired GPU memory utilization is (0.9, 83.79 GiB). Actual usage is 10.16 GiB for consumed memory (weights + non-torch), 2.03 GiB for peak activation, and 0.19 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=76517367911` (71.26 GiB) to fit into requested memory, or `--kv-cache-memory=85963045376` (80.06 GiB) to fully utilize gpu memory. Current kv cache memory in use is 71.59 GiB.
+(EngineCore pid=3661989) INFO 11-27 16:45:17 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore pid=3661989) INFO 11-27 16:45:17 [core.py:373] init engine (profile, create kv cache, warmup model) took 41.02 s (compilation: 11.53 s)
+(EngineCore pid=3661989) INFO 11-27 16:45:17 [kv_cache_utils.py:772] kv cache group sizes [32, 32, 32, 32, 16]
+(EngineCore pid=3661989) INFO 11-27 16:45:17 [kv_cache_utils.py:773] kv lcm block sizes 32
+(EngineCore pid=3661989) INFO 11-27 16:45:18 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=3661666) INFO 11-27 16:45:20 [hf.py:646] Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.
+(EngineCore pid=3661989) WARNING 11-27 16:45:20 [jit_monitor.py:140] CuTeDSL JIT compilation during inference: FlashAttentionForwardSm90. This causes a latency spike; consider extending warmup to cover this shape/config.
+<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__Tensorgmemoi64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i641_None_10'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+(EngineCore pid=3661989) WARNING 11-27 16:45:24 [jit_monitor.py:140] Triton kernel JIT compilation during inference: _topk_log_softmax_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+(EngineCore pid=3661989) INFO 11-27 16:45:24 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:45:46,921 bench INFO vllm_gemmaE2b_student main b=1 rep 0: 14.666 J/decision, 9.1 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:45:46 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:46:08,469 bench INFO vllm_gemmaE2b_student main b=1 rep 1: 14.493 J/decision, 9.3 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:46:08 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:46:31,448 bench INFO vllm_gemmaE2b_student main b=1 rep 2: 15.070 J/decision, 8.8 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:46:31 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:46:54,232 bench INFO vllm_gemmaE2b_student main b=1 rep 3: 15.088 J/decision, 8.8 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:46:54 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:47:16,815 bench INFO vllm_gemmaE2b_student main b=1 rep 4: 14.938 J/decision, 8.9 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:47:17 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:48:01,851 bench INFO vllm_gemmaE2b_student main b=8 rep 0: 6.902 J/decision, 22.4 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:48:01 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:48:43,153 bench INFO vllm_gemmaE2b_student main b=8 rep 1: 6.609 J/decision, 24.3 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:48:43 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:49:24,705 bench INFO vllm_gemmaE2b_student main b=8 rep 2: 6.667 J/decision, 24.1 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:49:24 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:50:07,497 bench INFO vllm_gemmaE2b_student main b=8 rep 3: 6.724 J/decision, 23.4 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:50:07 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:50:55,036 bench INFO vllm_gemmaE2b_student main b=8 rep 4: 7.222 J/decision, 21.1 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:50:56 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:51:32,754 bench INFO vllm_gemmaE2b_student main b=32 rep 0: 5.864 J/decision, 27.3 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:51:32 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:52:09,521 bench INFO vllm_gemmaE2b_student main b=32 rep 1: 5.921 J/decision, 27.3 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:52:09 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:52:48,205 bench INFO vllm_gemmaE2b_student main b=32 rep 2: 6.116 J/decision, 25.9 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:52:48 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:53:28,755 bench INFO vllm_gemmaE2b_student main b=32 rep 3: 6.280 J/decision, 24.7 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:53:28 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:54:08,966 bench INFO vllm_gemmaE2b_student main b=32 rep 4: 6.261 J/decision, 24.9 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:54:11 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:54:33,924 bench INFO vllm_gemmaE2b_student main b=128 rep 0: 4.532 J/decision, 44.2 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:54:33 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:54:57,151 bench INFO vllm_gemmaE2b_student main b=128 rep 1: 4.575 J/decision, 43.2 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:54:57 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:55:20,176 bench INFO vllm_gemmaE2b_student main b=128 rep 2: 4.568 J/decision, 43.6 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:55:20 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:55:42,656 bench INFO vllm_gemmaE2b_student main b=128 rep 3: 4.521 J/decision, 44.6 decisions/s
+(EngineCore pid=3661989) INFO 11-27 16:55:42 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:56:05,157 bench INFO vllm_gemmaE2b_student main b=128 rep 4: 4.502 J/decision, 44.6 decisions/s
+2026-11-27 16:57:01,518 bench INFO vllm_gemmaE2b_student quality run: 2000 predictions
+(MainProcess pid=3661666) INFO 11-27 16:57:01 [utils.py:638] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=3661989) INFO 11-27 16:57:01 [core.py:1409] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=3661989) INFO 11-27 16:57:01 [core.py:1558] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=3661989) INFO 11-27 16:57:01 [core.py:1589] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=3661989) INFO 11-27 16:57:01 [core.py:1422] [shutdown] EngineCore: exiting busy loop
+(MainProcess pid=3664720) INFO 11-27 16:57:14 [api_utils.py:286] non-default args: {'seed': 20261010, 'max_model_len': 8192, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.9, 'max_num_seqs': 128, 'max_logprobs': 64, 'disable_log_stats': True, 'limit_mm_per_prompt': {'image': 0, 'video': 0}, 'model': '<repo>/bridge/models/gemmaE2b-student-merged'}
+(MainProcess pid=3664720) INFO 11-27 16:57:14 [model.py:699] Resolved architecture: Gemma4ForConditionalGeneration
+(MainProcess pid=3664720) INFO 11-27 16:57:14 [model.py:2109] Using max model len 8192
+(MainProcess pid=3664720) WARNING 11-27 16:57:14 [model.py:1069] Model does not support mm_device_do_normalize, forcing mm_device_do_normalize = False.
+(MainProcess pid=3664720) INFO 11-27 16:57:16 [scheduler.py:308] Chunked prefill is enabled with max_num_batched_tokens=16384.
+(MainProcess pid=3664720) INFO 11-27 16:57:16 [config.py:259] Gemma4 model has heterogeneous head dimensions {'sliding_attention': 256, 'full_attention': 512}. Using FA4 for all layers to avoid mixed FA3/FA4 penalty.
+(MainProcess pid=3664720) INFO 11-27 16:57:16 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=3664720) INFO 11-27 16:57:42 [base.py:255] Multi-modal warmup completed in 0.212s
+(EngineCore pid=3665055) INFO 11-27 16:57:42 [core.py:129] Initializing a V1 LLM engine (v0.31.0) with config: model='<repo>/bridge/models/gemmaE2b-student-merged', speculative_config=None, tokenizer='<repo>/bridge/models/gemmaE2b-student-merged', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=20261010, served_model_name=<repo>/bridge/models/gemmaE2b-student-merged, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [16384], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 256, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_jit_warmup=True, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None)
+(EngineCore pid=3665055) INFO 11-27 16:57:44 [parallel_state.py:1825] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_1b386de10e61464a8f8041573c86ad45 backend=nccl
+(EngineCore pid=3665055) INFO 11-27 16:57:44 [parallel_state.py:2269] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=3665055) INFO 11-27 16:57:44 [gpu_worker.py:479] Using V2 Model Runner
+(EngineCore pid=3665055) INFO 11-27 16:57:45 [model_runner.py:375] Loading model from scratch...
+(EngineCore pid=3665055) INFO 11-27 16:57:46 [cuda.py:526] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=3665055) INFO 11-27 16:57:46 [flash_attn.py:1167] Using FlashAttention version 4
+<frozen importlib._bootstrap_external>:1297: FutureWarning: The cuda.cudart module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.runtime module instead.
+<frozen importlib._bootstrap_external>:1297: FutureWarning: The cuda.nvrtc module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.nvrtc module instead.
+(EngineCore pid=3665055) INFO 11-27 16:57:46 [weight_utils.py:1063] Filesystem type for checkpoints: EXT4. Checkpoint size: 9.51 GiB. Available RAM: 970.60 GiB.
+(EngineCore pid=3665055) INFO 11-27 16:57:46 [weight_utils.py:1086] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.44s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.44s/it]
+
+(EngineCore pid=3665055) INFO 11-27 16:57:48 [default_loader.py:484] Loading weights took 1.59 seconds
+(EngineCore pid=3665055) INFO 11-27 16:57:48 [model_runner.py:407] Model loading took 9.66 GiB memory and 3.890837 seconds
+(EngineCore pid=3665055) INFO 11-27 16:57:48 [topk_topp_sampler.py:124] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=3665055) INFO 11-27 16:57:48 [torch_utils.py:286] Reducing Torch threads from 72 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+(EngineCore pid=3665055) INFO 11-27 16:57:48 [utils.py:343] Using LBNHC KV cache layout.
+(EngineCore pid=3665055) INFO 11-27 16:57:49 [encoder_runner.py:131] Encoder cache will be initialized with a budget of 16384 tokens, and profiled with 21 audio items of the maximum feature size.
+(EngineCore pid=3665055) INFO 11-27 16:57:58 [backends.py:1088] vLLM's torch.compile cache is disabled.
+(EngineCore pid=3665055) INFO 11-27 16:57:58 [backends.py:1151] Dynamo bytecode transform time: 8.34 s
+(EngineCore pid=3665055) INFO 11-27 16:57:58 [backends.py:391] Compiling a graph for compile range (1, 16384) takes 0.57 s
+(EngineCore pid=3665055) INFO 11-27 16:58:00 [monitor.py:53] torch.compile and initial profiling/warmup run together took 10.92 s in total
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/35 [00:00<?, ?it/s]<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__Tensorgmemoi64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i641_None_10'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+
+Capturing CUDA graphs (PIECEWISE):   3%|▎         | 1/35 [00:07<04:13,  7.44s/it]
+Capturing CUDA graphs (PIECEWISE):  11%|█▏        | 4/35 [00:07<00:44,  1.45s/it]
+Capturing CUDA graphs (PIECEWISE):  20%|██        | 7/35 [00:07<00:19,  1.43it/s]
+Capturing CUDA graphs (PIECEWISE):  26%|██▌       | 9/35 [00:07<00:12,  2.09it/s]
+Capturing CUDA graphs (PIECEWISE):  34%|███▍      | 12/35 [00:07<00:06,  3.36it/s]
+Capturing CUDA graphs (PIECEWISE):  40%|████      | 14/35 [00:08<00:04,  4.38it/s]
+Capturing CUDA graphs (PIECEWISE):  46%|████▌     | 16/35 [00:08<00:03,  5.65it/s]
+Capturing CUDA graphs (PIECEWISE):  54%|█████▍    | 19/35 [00:08<00:02,  7.78it/s]
+Capturing CUDA graphs (PIECEWISE):  60%|██████    | 21/35 [00:08<00:01,  9.15it/s]
+Capturing CUDA graphs (PIECEWISE):  66%|██████▌   | 23/35 [00:08<00:01, 10.72it/s]
+Capturing CUDA graphs (PIECEWISE):  71%|███████▏  | 25/35 [00:08<00:00, 12.17it/s]
+Capturing CUDA graphs (PIECEWISE):  77%|███████▋  | 27/35 [00:08<00:00, 13.64it/s]
+Capturing CUDA graphs (PIECEWISE):  83%|████████▎ | 29/35 [00:08<00:00, 14.88it/s]
+Capturing CUDA graphs (PIECEWISE):  89%|████████▊ | 31/35 [00:08<00:00, 15.98it/s]
+Capturing CUDA graphs (PIECEWISE):  97%|█████████▋| 34/35 [00:09<00:00, 17.67it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 35/35 [00:09<00:00,  3.82it/s]
+
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 34.21it/s]
+(EngineCore pid=3665055) INFO 11-27 16:58:12 [model_runner.py:1087] Graph capturing finished in 10 secs, took 0.38 GiB
+(EngineCore pid=3665055) INFO 11-27 16:58:12 [gpu_worker.py:692] Available KV cache memory: 71.59 GiB
+(EngineCore pid=3665055) INFO 11-27 16:58:12 [gpu_worker.py:707] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.9000 is equivalent to --gpu-memory-utilization=0.8955 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.9045. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.
+(EngineCore pid=3665055) INFO 11-27 16:58:12 [kv_cache_utils.py:2464] GPU KV cache size: 4,159,839 tokens, Maximum concurrency for 8,192 tokens per request: 507.79x
+(EngineCore pid=3665055) INFO 11-27 16:58:13 [kernel_warmup.py:172] JIT kernel warmup starting.
+
+JIT kernel warmup (5 compile keys):   0%|          | 0/1 [00:00<?, ?kernel/s]<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__FakeTensorBFloat16div1div1div1i64div8i64div81_FakeTensorBFloat16div1div1div1div1i64div8i6'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+
+JIT kernel warmup (5 compile keys): 100%|██████████| 1/1 [00:05<00:00,  5.44s/kernel, FA4DenseAttentionKernel (5 keys)]
+JIT kernel warmup (5 compile keys): 100%|██████████| 1/1 [00:05<00:00,  5.44s/kernel, FA4DenseAttentionKernel (5 keys)]
+(EngineCore pid=3665055) INFO 11-27 16:58:18 [kernel_warmup.py:185] JIT kernel warmup finished in 5.44s.
+
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/35 [00:00<?, ?it/s]
+Capturing CUDA graphs (PIECEWISE):   9%|▊         | 3/35 [00:00<00:01, 24.02it/s]
+Capturing CUDA graphs (PIECEWISE):  17%|█▋        | 6/35 [00:00<00:01, 24.58it/s]
+Capturing CUDA graphs (PIECEWISE):  26%|██▌       | 9/35 [00:00<00:01, 24.72it/s]
+Capturing CUDA graphs (PIECEWISE):  34%|███▍      | 12/35 [00:00<00:00, 24.87it/s]
+Capturing CUDA graphs (PIECEWISE):  43%|████▎     | 15/35 [00:00<00:00, 24.80it/s]
+Capturing CUDA graphs (PIECEWISE):  51%|█████▏    | 18/35 [00:00<00:00, 24.81it/s]
+Capturing CUDA graphs (PIECEWISE):  60%|██████    | 21/35 [00:00<00:00, 24.74it/s]
+Capturing CUDA graphs (PIECEWISE):  69%|██████▊   | 24/35 [00:00<00:00, 24.70it/s]
+Capturing CUDA graphs (PIECEWISE):  77%|███████▋  | 27/35 [00:01<00:00, 24.61it/s]
+Capturing CUDA graphs (PIECEWISE):  86%|████████▌ | 30/35 [00:01<00:00, 24.51it/s]
+Capturing CUDA graphs (PIECEWISE):  94%|█████████▍| 33/35 [00:01<00:00, 24.59it/s]
+Capturing CUDA graphs (PIECEWISE): 100%|██████████| 35/35 [00:01<00:00, 24.62it/s]
+
+Capturing CUDA graphs (FULL):   0%|          | 0/19 [00:00<?, ?it/s]
+Capturing CUDA graphs (FULL):  21%|██        | 4/19 [00:00<00:00, 35.58it/s]
+Capturing CUDA graphs (FULL):  42%|████▏     | 8/19 [00:00<00:00, 35.89it/s]<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__Tensorgmemoi64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tens'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+
+Capturing CUDA graphs (FULL):  63%|██████▎   | 12/19 [00:04<00:03,  1.80it/s]
+Capturing CUDA graphs (FULL):  84%|████████▍ | 16/19 [00:05<00:01,  2.87it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 19/19 [00:06<00:00,  2.50it/s]
+Capturing CUDA graphs (FULL): 100%|██████████| 19/19 [00:06<00:00,  2.86it/s]
+(EngineCore pid=3665055) INFO 11-27 16:58:28 [model_runner.py:1087] Graph capturing finished in 9 secs, took 0.19 GiB
+(EngineCore pid=3665055) INFO 11-27 16:58:28 [gpu_worker.py:892] CUDA graph pool memory: 0.19 GiB (actual), 0.42 GiB (estimated), difference: 0.23 GiB (124.2%).
+(EngineCore pid=3665055) INFO 11-27 16:58:28 [gpu_worker.py:955] Free memory on device (92.58/93.1 GiB) on startup. Desired GPU memory utilization is (0.9, 83.79 GiB). Actual usage is 10.16 GiB for consumed memory (weights + non-torch), 2.03 GiB for peak activation, and 0.19 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=76517367911` (71.26 GiB) to fit into requested memory, or `--kv-cache-memory=85963045376` (80.06 GiB) to fully utilize gpu memory. Current kv cache memory in use is 71.59 GiB.
+(EngineCore pid=3665055) INFO 11-27 16:58:28 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore pid=3665055) INFO 11-27 16:58:29 [core.py:373] init engine (profile, create kv cache, warmup model) took 40.36 s (compilation: 10.92 s)
+(EngineCore pid=3665055) INFO 11-27 16:58:29 [kv_cache_utils.py:772] kv cache group sizes [32, 32, 32, 32, 16]
+(EngineCore pid=3665055) INFO 11-27 16:58:29 [kv_cache_utils.py:773] kv lcm block sizes 32
+(EngineCore pid=3665055) INFO 11-27 16:58:29 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=3664720) INFO 11-27 16:58:32 [hf.py:646] Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.
+(EngineCore pid=3665055) WARNING 11-27 16:58:32 [jit_monitor.py:140] CuTeDSL JIT compilation during inference: FlashAttentionForwardSm90. This causes a latency spike; consider extending warmup to cover this shape/config.
+<repo>/.venv/lib/python3.12/site-packages/nvidia_cutlass_dsl/dsl_packages/cutlass/base_dsl/dsl.py:2463: UserWarning: Argument aux_data (position 18) cannot be converted to a JitArgument for function 'cutlass___call___vllmvllm_flash_attncuteflash_fwd_sm90FlashAttentionForwardSm90_object_at__Tensorgmemoi64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i64i641_Tensorgmemoi64i641_None_10'. Its type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>` is not supported. If the value is known at compile time, annotate it: `aux_data: Constexpr`. Otherwise, implement the `JitArgument` or `DynamicExpression` protocol for type `<class 'vllm.vllm_flash_attn.cute.utils.AuxData'>`, or register a custom argument adapter.
+  exe_args, func_types, adapted_args = self.generate_mlir_function_types(
+(EngineCore pid=3665055) WARNING 11-27 16:58:39 [jit_monitor.py:140] Triton kernel JIT compilation during inference: _topk_log_softmax_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+(EngineCore pid=3665055) INFO 11-27 16:58:40 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:59:13,478 bench INFO vllm_gemmaE2b_student main b=8 rep 0: 5.718 J/decision, 30.6 decisions/s
+(EngineCore pid=3665055) INFO 11-27 16:59:13 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 16:59:47,640 bench INFO vllm_gemmaE2b_student main b=8 rep 1: 5.893 J/decision, 29.3 decisions/s
+(EngineCore pid=3665055) INFO 11-27 16:59:47 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:00:33,283 bench INFO vllm_gemmaE2b_student main b=8 rep 2: 6.936 J/decision, 22.0 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:00:33 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:01:23,063 bench INFO vllm_gemmaE2b_student main b=8 rep 3: 7.299 J/decision, 20.1 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:01:23 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:02:13,305 bench INFO vllm_gemmaE2b_student main b=8 rep 4: 7.353 J/decision, 19.9 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:02:15 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:02:51,227 bench INFO vllm_gemmaE2b_student main b=32 rep 0: 5.737 J/decision, 28.1 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:02:51 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:03:18,758 bench INFO vllm_gemmaE2b_student main b=32 rep 1: 5.006 J/decision, 36.4 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:03:18 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:03:50,526 bench INFO vllm_gemmaE2b_student main b=32 rep 2: 5.401 J/decision, 31.6 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:03:50 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:04:22,029 bench INFO vllm_gemmaE2b_student main b=32 rep 3: 5.380 J/decision, 31.8 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:04:22 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:04:49,253 bench INFO vllm_gemmaE2b_student main b=32 rep 4: 4.988 J/decision, 36.9 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:04:55 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:05:16,758 bench INFO vllm_gemmaE2b_student main b=128 rep 0: 4.357 J/decision, 47.0 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:05:16 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:05:38,519 bench INFO vllm_gemmaE2b_student main b=128 rep 1: 4.407 J/decision, 46.1 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:05:38 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:06:00,311 bench INFO vllm_gemmaE2b_student main b=128 rep 2: 4.427 J/decision, 46.0 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:06:00 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:06:22,919 bench INFO vllm_gemmaE2b_student main b=128 rep 3: 4.504 J/decision, 44.4 decisions/s
+(EngineCore pid=3665055) INFO 11-27 17:06:22 [block_pool.py:864] Successfully reset prefix cache
+2026-11-27 17:06:45,262 bench INFO vllm_gemmaE2b_student main b=128 rep 4: 4.471 J/decision, 44.9 decisions/s
+(MainProcess pid=3664720) INFO 11-27 17:06:45 [utils.py:638] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=3665055) INFO 11-27 17:06:45 [core.py:1409] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=3665055) INFO 11-27 17:06:45 [core.py:1558] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=3665055) INFO 11-27 17:06:45 [core.py:1589] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=3665055) INFO 11-27 17:06:45 [core.py:1422] [shutdown] EngineCore: exiting busy loop

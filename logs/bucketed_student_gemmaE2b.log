@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 821/1951 [00:00<00:00, 8185.34it/s]Loading weights:  86%|████████▌ | 1677/1951 [00:00<00:00, 8404.21it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 8420.53it/s]
+2026-10-19 21:26:07,636 bench INFO student_gemmaE2b main b=8 rep 0: 24.651 J/decision, 11.4 decisions/s
+2026-10-19 21:27:27,773 bench INFO student_gemmaE2b main b=8 rep 1: 23.697 J/decision, 12.5 decisions/s
+2026-10-19 21:28:49,514 bench INFO student_gemmaE2b main b=8 rep 2: 23.846 J/decision, 12.2 decisions/s
+2026-10-19 21:30:10,973 bench INFO student_gemmaE2b main b=8 rep 3: 23.840 J/decision, 12.3 decisions/s
+2026-10-19 21:31:32,505 bench INFO student_gemmaE2b main b=8 rep 4: 23.817 J/decision, 12.3 decisions/s
+2026-10-19 21:33:06,056 bench INFO student_gemmaE2b main b=32 rep 0: 24.403 J/decision, 11.9 decisions/s
+2026-10-19 21:34:27,314 bench INFO student_gemmaE2b main b=32 rep 1: 23.824 J/decision, 12.3 decisions/s
+2026-10-19 21:35:48,396 bench INFO student_gemmaE2b main b=32 rep 2: 23.849 J/decision, 12.3 decisions/s
+2026-10-19 21:37:09,438 bench INFO student_gemmaE2b main b=32 rep 3: 23.827 J/decision, 12.3 decisions/s
+2026-10-19 21:38:30,180 bench INFO student_gemmaE2b main b=32 rep 4: 23.802 J/decision, 12.4 decisions/s
+2026-10-19 21:40:13,186 bench INFO student_gemmaE2b main b=128 rep 0: 24.281 J/decision, 12.2 decisions/s
+2026-10-19 21:41:34,862 bench INFO student_gemmaE2b main b=128 rep 1: 24.271 J/decision, 12.2 decisions/s
+2026-10-19 21:42:56,220 bench INFO student_gemmaE2b main b=128 rep 2: 24.167 J/decision, 12.3 decisions/s
+2026-10-19 21:44:17,614 bench INFO student_gemmaE2b main b=128 rep 3: 24.433 J/decision, 12.3 decisions/s
+2026-10-19 21:45:39,235 bench INFO student_gemmaE2b main b=128 rep 4: 24.575 J/decision, 12.3 decisions/s

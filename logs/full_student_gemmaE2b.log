@@ -1,0 +1,38 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 932/1951 [00:00<00:00, 9318.56it/s]Loading weights:  97%|█████████▋| 1893/1951 [00:00<00:00, 9473.80it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9471.48it/s]
+2026-10-19 12:14:05,804 bench INFO student_gemmaE2b main b=1 rep 0: 29.753 J/decision, 6.4 decisions/s
+2026-10-19 12:14:25,405 bench INFO student_gemmaE2b main b=1 rep 1: 24.102 J/decision, 10.2 decisions/s
+2026-10-19 12:14:44,954 bench INFO student_gemmaE2b main b=1 rep 2: 24.307 J/decision, 10.3 decisions/s
+2026-10-19 12:15:04,424 bench INFO student_gemmaE2b main b=1 rep 3: 24.229 J/decision, 10.3 decisions/s
+2026-10-19 12:15:23,987 bench INFO student_gemmaE2b main b=1 rep 4: 24.397 J/decision, 10.2 decisions/s
+2026-10-19 12:17:31,417 bench INFO student_gemmaE2b main b=8 rep 0: 39.831 J/decision, 7.9 decisions/s
+2026-10-19 12:19:24,860 bench INFO student_gemmaE2b main b=8 rep 1: 38.405 J/decision, 8.8 decisions/s
+2026-10-19 12:21:17,979 bench INFO student_gemmaE2b main b=8 rep 2: 38.445 J/decision, 8.8 decisions/s
+2026-10-19 12:23:11,182 bench INFO student_gemmaE2b main b=8 rep 3: 38.453 J/decision, 8.8 decisions/s
+2026-10-19 12:25:04,461 bench INFO student_gemmaE2b main b=8 rep 4: 38.474 J/decision, 8.8 decisions/s
+2026-10-19 12:27:49,259 bench INFO student_gemmaE2b main b=32 rep 0: 55.878 J/decision, 6.2 decisions/s
+2026-10-19 12:30:26,526 bench INFO student_gemmaE2b main b=32 rep 1: 55.294 J/decision, 6.4 decisions/s
+2026-10-19 12:33:03,990 bench INFO student_gemmaE2b main b=32 rep 2: 55.370 J/decision, 6.4 decisions/s
+2026-10-19 12:35:41,416 bench INFO student_gemmaE2b main b=32 rep 3: 55.363 J/decision, 6.4 decisions/s
+2026-10-19 12:38:18,750 bench INFO student_gemmaE2b main b=32 rep 4: 55.356 J/decision, 6.4 decisions/s
+2026-10-19 12:40:26,232 bench INFO student_gemmaE2b main b=128 rep 0: 37.165 J/decision, 8.9 decisions/s
+2026-10-19 12:42:17,369 bench INFO student_gemmaE2b main b=128 rep 1: 36.757 J/decision, 9.0 decisions/s
+2026-10-19 12:44:08,670 bench INFO student_gemmaE2b main b=128 rep 2: 36.791 J/decision, 9.0 decisions/s
+2026-10-19 12:45:59,732 bench INFO student_gemmaE2b main b=128 rep 3: 36.774 J/decision, 9.0 decisions/s
+2026-10-19 12:47:51,056 bench INFO student_gemmaE2b main b=128 rep 4: 36.838 J/decision, 9.0 decisions/s
+2026-10-19 12:47:59,185 bench INFO student_gemmaE2b len256 b=32 rep 0: 9.223 J/decision, 41.3 decisions/s
+2026-10-19 12:48:06,009 bench INFO student_gemmaE2b len256 b=32 rep 1: 8.857 J/decision, 44.2 decisions/s
+2026-10-19 12:48:12,783 bench INFO student_gemmaE2b len256 b=32 rep 2: 8.869 J/decision, 44.5 decisions/s
+2026-10-19 12:48:19,556 bench INFO student_gemmaE2b len256 b=32 rep 3: 8.870 J/decision, 44.5 decisions/s
+2026-10-19 12:48:26,330 bench INFO student_gemmaE2b len256 b=32 rep 4: 8.747 J/decision, 44.5 decisions/s
+2026-10-19 12:48:52,473 bench INFO student_gemmaE2b len1k b=32 rep 0: 30.138 J/decision, 12.7 decisions/s
+2026-10-19 12:49:15,674 bench INFO student_gemmaE2b len1k b=32 rep 1: 29.828 J/decision, 13.0 decisions/s
+2026-10-19 12:49:38,893 bench INFO student_gemmaE2b len1k b=32 rep 2: 29.815 J/decision, 12.9 decisions/s
+2026-10-19 12:50:02,108 bench INFO student_gemmaE2b len1k b=32 rep 3: 29.825 J/decision, 12.9 decisions/s
+2026-10-19 12:50:25,332 bench INFO student_gemmaE2b len1k b=32 rep 4: 29.863 J/decision, 12.9 decisions/s
+2026-10-19 12:51:04,792 bench INFO student_gemmaE2b len4k b=32 rep 0: 44.068 J/decision, 8.4 decisions/s
+2026-10-19 12:51:40,276 bench INFO student_gemmaE2b len4k b=32 rep 1: 44.071 J/decision, 8.5 decisions/s
+2026-10-19 12:52:15,728 bench INFO student_gemmaE2b len4k b=32 rep 2: 43.969 J/decision, 8.5 decisions/s
+2026-10-19 12:52:51,174 bench INFO student_gemmaE2b len4k b=32 rep 3: 43.960 J/decision, 8.5 decisions/s
+2026-10-19 12:53:26,615 bench INFO student_gemmaE2b len4k b=32 rep 4: 43.901 J/decision, 8.5 decisions/s
+[W1019 12:57:00.105045472 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 7321157632 bytes (free: 6667763712, total: 99960487936).
+2026-10-19 12:58:33,364 bench INFO student_gemmaE2b quality run: 2000 predictions

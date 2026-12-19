@@ -1,0 +1,20 @@
+2026-10-19 20:59:36,816 bench INFO GPU 2: measuring idle power for 300 s
+2026-10-19 21:04:36,832 bench INFO GPU 2 idle 62.2 W
+Fetching 48 files:   0%|          | 0/48 [00:00<?, ?it/s]Fetching 48 files: 100%|██████████| 48/48 [00:00<00:00, 1490.77it/s]
+Loading weights:   0%|          | 0/1183 [00:00<?, ?it/s]Loading weights:  68%|██████▊   | 810/1183 [00:00<00:00, 8034.46it/s]Loading weights: 100%|██████████| 1183/1183 [00:00<00:00, 8046.51it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-19 21:06:20,208 bench INFO pplx main b=8 rep 0: 31.959 J/decision, 12.2 decisions/s
+2026-10-19 21:07:42,488 bench INFO pplx main b=8 rep 1: 32.174 J/decision, 12.2 decisions/s
+2026-10-19 21:09:04,731 bench INFO pplx main b=8 rep 2: 32.139 J/decision, 12.2 decisions/s
+2026-10-19 21:10:26,813 bench INFO pplx main b=8 rep 3: 32.100 J/decision, 12.2 decisions/s
+2026-10-19 21:11:48,849 bench INFO pplx main b=8 rep 4: 32.087 J/decision, 12.2 decisions/s
+2026-10-19 21:13:18,074 bench INFO pplx main b=32 rep 0: 31.910 J/decision, 12.3 decisions/s
+2026-10-19 21:14:39,496 bench INFO pplx main b=32 rep 1: 31.881 J/decision, 12.3 decisions/s
+2026-10-19 21:16:00,711 bench INFO pplx main b=32 rep 2: 31.796 J/decision, 12.3 decisions/s
+2026-10-19 21:17:21,979 bench INFO pplx main b=32 rep 3: 31.843 J/decision, 12.3 decisions/s
+2026-10-19 21:18:43,222 bench INFO pplx main b=32 rep 4: 31.827 J/decision, 12.3 decisions/s
+2026-10-19 21:20:30,338 bench INFO pplx main b=128 rep 0: 31.812 J/decision, 12.3 decisions/s
+2026-10-19 21:21:51,484 bench INFO pplx main b=128 rep 1: 31.786 J/decision, 12.3 decisions/s
+2026-10-19 21:23:12,583 bench INFO pplx main b=128 rep 2: 31.775 J/decision, 12.3 decisions/s
+2026-10-19 21:24:33,706 bench INFO pplx main b=128 rep 3: 31.785 J/decision, 12.3 decisions/s
+2026-10-19 21:25:55,010 bench INFO pplx main b=128 rep 4: 31.832 J/decision, 12.3 decisions/s

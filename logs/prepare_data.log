@@ -1,0 +1,8 @@
+2026-10-19 09:40:04,779 data INFO len256: 300 windows of 256 tokens
+2026-10-19 09:40:11,182 data INFO len1k: 300 windows of 1024 tokens
+2026-10-19 09:40:19,714 data INFO len4k: 300 windows of 4096 tokens
+2026-10-19 09:40:19,825 data INFO quality: 2000 requests
+2026-10-19 09:40:19,851 data INFO main: 1000 requests
+2026-10-19 09:40:19,861 data INFO len256: 300 requests
+2026-10-19 09:40:19,889 data INFO len1k: 300 requests
+2026-10-19 09:40:19,997 data INFO len4k: 300 requests

@@ -1,0 +1,41 @@
+2026-10-19 10:16:48,488 bench INFO GPU 3: measuring idle power for 300 s
+2026-10-19 10:21:48,501 bench INFO GPU 3 idle 60.0 W
+Fetching 48 files:   0%|          | 0/48 [00:00<?, ?it/s]Fetching 48 files: 100%|██████████| 48/48 [00:00<00:00, 1534.48it/s]
+Loading weights:   0%|          | 0/1183 [00:00<?, ?it/s]Loading weights:  72%|███████▏  | 849/1183 [00:00<00:00, 8488.33it/s]Loading weights: 100%|██████████| 1183/1183 [00:00<00:00, 8273.78it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-19 10:22:31,529 bench INFO pplx main b=1 rep 0: 38.342 J/decision, 8.5 decisions/s
+2026-10-19 10:22:54,362 bench INFO pplx main b=1 rep 1: 38.627 J/decision, 8.8 decisions/s
+2026-10-19 10:23:17,161 bench INFO pplx main b=1 rep 2: 38.928 J/decision, 8.8 decisions/s
+2026-10-19 10:23:40,398 bench INFO pplx main b=1 rep 3: 39.355 J/decision, 8.6 decisions/s
+2026-10-19 10:24:03,253 bench INFO pplx main b=1 rep 4: 39.306 J/decision, 8.8 decisions/s
+2026-10-19 10:26:41,241 bench INFO pplx main b=8 rep 0: 61.906 J/decision, 6.4 decisions/s
+2026-10-19 10:29:17,171 bench INFO pplx main b=8 rep 1: 61.576 J/decision, 6.4 decisions/s
+2026-10-19 10:31:53,362 bench INFO pplx main b=8 rep 2: 61.670 J/decision, 6.4 decisions/s
+2026-10-19 10:34:29,233 bench INFO pplx main b=8 rep 3: 61.596 J/decision, 6.4 decisions/s
+2026-10-19 10:37:04,956 bench INFO pplx main b=8 rep 4: 61.529 J/decision, 6.4 decisions/s
+2026-10-19 10:39:44,975 bench INFO pplx main b=32 rep 0: 61.383 J/decision, 6.4 decisions/s
+2026-10-19 10:42:20,279 bench INFO pplx main b=32 rep 1: 61.417 J/decision, 6.4 decisions/s
+2026-10-19 10:44:55,504 bench INFO pplx main b=32 rep 2: 61.398 J/decision, 6.4 decisions/s
+2026-10-19 10:47:30,701 bench INFO pplx main b=32 rep 3: 61.395 J/decision, 6.4 decisions/s
+2026-10-19 10:50:06,083 bench INFO pplx main b=32 rep 4: 61.436 J/decision, 6.4 decisions/s
+2026-10-19 10:53:00,923 bench INFO pplx main b=128 rep 0: 61.425 J/decision, 6.4 decisions/s
+2026-10-19 10:55:36,186 bench INFO pplx main b=128 rep 1: 61.402 J/decision, 6.4 decisions/s
+2026-10-19 10:58:11,464 bench INFO pplx main b=128 rep 2: 61.382 J/decision, 6.4 decisions/s
+2026-10-19 11:00:46,610 bench INFO pplx main b=128 rep 3: 61.368 J/decision, 6.4 decisions/s
+2026-10-19 11:03:21,612 bench INFO pplx main b=128 rep 4: 61.359 J/decision, 6.5 decisions/s
+2026-10-19 11:03:44,013 bench INFO pplx len256 b=32 rep 0: 26.690 J/decision, 14.9 decisions/s
+2026-10-19 11:04:04,229 bench INFO pplx len256 b=32 rep 1: 26.671 J/decision, 14.9 decisions/s
+2026-10-19 11:04:24,414 bench INFO pplx len256 b=32 rep 2: 26.705 J/decision, 14.9 decisions/s
+2026-10-19 11:04:44,615 bench INFO pplx len256 b=32 rep 3: 26.681 J/decision, 14.9 decisions/s
+2026-10-19 11:05:04,848 bench INFO pplx len256 b=32 rep 4: 26.666 J/decision, 14.9 decisions/s
+2026-10-19 11:06:08,732 bench INFO pplx len1k b=32 rep 0: 76.501 J/decision, 5.2 decisions/s
+2026-10-19 11:07:06,433 bench INFO pplx len1k b=32 rep 1: 76.662 J/decision, 5.2 decisions/s
+2026-10-19 11:08:04,148 bench INFO pplx len1k b=32 rep 2: 76.665 J/decision, 5.2 decisions/s
+2026-10-19 11:09:01,931 bench INFO pplx len1k b=32 rep 3: 76.774 J/decision, 5.2 decisions/s
+2026-10-19 11:09:59,632 bench INFO pplx len1k b=32 rep 4: 76.638 J/decision, 5.2 decisions/s
+2026-10-19 11:14:14,858 bench INFO pplx len4k b=32 rep 0: 302.346 J/decision, 1.3 decisions/s
+2026-10-19 11:18:05,231 bench INFO pplx len4k b=32 rep 1: 301.937 J/decision, 1.3 decisions/s
+2026-10-19 11:21:55,603 bench INFO pplx len4k b=32 rep 2: 301.819 J/decision, 1.3 decisions/s
+2026-10-19 11:25:45,943 bench INFO pplx len4k b=32 rep 3: 301.805 J/decision, 1.3 decisions/s
+2026-10-19 11:29:36,184 bench INFO pplx len4k b=32 rep 4: 301.561 J/decision, 1.3 decisions/s
+2026-10-19 11:34:45,134 bench INFO pplx quality run: 2000 predictions
